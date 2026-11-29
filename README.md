@@ -34,6 +34,7 @@
 ## 📰 noviembre 29, 2026 — Como nacen noticias
 
 Un ninato conoce a otro ninato y asi saca noticia.. de ninatos... :D
+que tienes larga barba se cagan en pantalones
 
 ---
 
