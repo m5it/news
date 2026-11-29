@@ -31,6 +31,12 @@
 
 ---
 
+## 🛡️ noviembre 29, 2026 — Opencode :x
+
+- As I Open Opencode It start sending some requests to my ollama... Without logic.. you need to pkill opencode to stop... what is doing this thing noone know.. this is not good!!!
+
+---
+
 ## 📺 noviembre 29, 2026 — Music 60-70
 
 <a href="https://www.youtube.com/watch?v=Hzv-K-s_WCQ">https://www.youtube.com/watch?v=Hzv-K-s_WCQ</a>
