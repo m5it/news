@@ -31,6 +31,12 @@
 
 ---
 
+## 📺 noviembre 29, 2026 — Music 60-70
+
+<a href="https://www.youtube.com/watch?v=Hzv-K-s_WCQ">https://www.youtube.com/watch?v=Hzv-K-s_WCQ</a>
+
+---
+
 ## 🌍 November 28, 2026 — Egipt and obelisks
 
 > 🇪🇬 **Ancient Egypt** | 🤷 **Alternate History** | 😄 **Sarcastic**
