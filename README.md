@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 noviembre 29, 2026 — Ultimos dias
+
+- Ultimos dias tengo problemas con ganas.. tambien cervesa no coloca no nada no coloca.. :x muy raro.. :) todo sabe a agua... :D
+
+---
+
 ## 📰 noviembre 29, 2026 — Como nacen noticias
 
 Un ninato conoce a otro ninato y asi saca noticia.. de ninatos... :D
