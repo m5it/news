@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 noviembre 29, 2026 — Como nacen noticias
+
+Un ninato conoce a otro ninato y asi saca noticia.. de ninatos... :D
+
+---
+
 ## 🛡️ noviembre 29, 2026 — Opencode :x
 
 - As I Open Opencode It start sending some requests to my ollama... Without logic.. you need to pkill opencode to stop... what is doing this thing noone know.. this is not good!!!
