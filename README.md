@@ -47,7 +47,7 @@ que tienes larga barba se cagan en pantalones
 ## 🛡️ noviembre 29, 2026 — Opencode :x
 
 - As I Open Opencode It start sending some requests to my ollama... Without logic.. you need to pkill opencode to stop... what is doing this thing noone know.. this is not good!!!
-. Well There was defined my local model and because of this it start using it.. all cool and fine...
+- Well There was defined my local model and because of this it start using it.. all cool and fine...
 
 ---
 
