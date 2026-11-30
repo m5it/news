@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 noviembre 30, 2026 — Nuevo dia
+
+Hoy dia de triana <a href="https://www.youtube.com/watch?v=YIaSyAcL1zU&list=RDYIaSyAcL1zU&start_radio=1">https://www.youtube.com/watch?v=YIaSyAcL1zU&list=RDYIaSyAcL1zU&start_radio=1</a>
+
+---
+
 ## 📰 noviembre 29, 2026 — Ultimos dias
 
 - Ultimos dias tengo problemas con ganas.. tambien cervesa no coloca no nada no coloca.. :x muy raro.. :) todo sabe a agua... :D
