@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 noviembre 30, 2026 — Good serie - anime
+
+<a href="https://www.youtube.com/watch?v=oK8gUICoN0Q">https://www.youtube.com/watch?v=oK8gUICoN0Q</a>
+
+---
+
 ## 📰 noviembre 30, 2026 — Nuevo dia
 
 Hoy dia de triana <a href="https://www.youtube.com/watch?v=YIaSyAcL1zU&list=RDYIaSyAcL1zU&start_radio=1">https://www.youtube.com/watch?v=YIaSyAcL1zU&list=RDYIaSyAcL1zU&start_radio=1</a>
