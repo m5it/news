@@ -31,6 +31,15 @@
 
 ---
 
+## 📰 diciembre 01, 2026 — que se perdio?
+
+> 🤷 **Directo** | 👶 **Juventud** | 🕰️ **Viejos**
+
+- ¿A qué preguntas a la juventud... no se ha perdido nada...
+- Ser "perdido" es cosa de viejos. ;)
+
+---
+
 ## 📰 diciembre 01, 2026 — Ayuda? Cobro? De verda?
 
 > 🙄 **Frustración** | ⚖️ **Respecto** | 🇪🇸 **Directo**
