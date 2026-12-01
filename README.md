@@ -34,6 +34,7 @@
 ## 📰 diciembre 01, 2026 — Ayuda? Cobro? De verda?
 
 porfavor page la entonces mamones
+12 anos estado no me dejo nada.. asi que no se de que conjo hablas
 
 ---
 
