@@ -35,7 +35,7 @@
 
 > 🙄 **Frustración** | ⚖️ **Respecto** | 🇪🇸 **Directo**
 
-- Por favor... pagá la cuenta entonces, mamones. 12 años y no me dejaste nada... así que no sé de qué conversas.
+- Por favor... pagá la cuenta entonces. 12 años y no me dejaste nada... así que no sé de qué conversas.
 - En cambio, vosotros gastáis 1000 agentes en un día para nada... ¿sabéis cuánto cuesta eso??
 - Pues eso es así.
 - Para mí el respeto significa mucho, así que... ¿qué me va a hacer con algo así? Tengo problemas hasta con mi vida...
