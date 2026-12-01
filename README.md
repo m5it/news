@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 01, 2026 — Ayuda? Cobro? De verda?
+
+porfavor page la entonces mamones
+
+---
+
 ## 📰 noviembre 30, 2026 — interesting is ai profitable
 
 Well, it is?
