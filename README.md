@@ -33,12 +33,15 @@
 
 ## 📰 diciembre 01, 2026 — Ayuda? Cobro? De verda?
 
-porfavor page la entonces mamones
-12 anos estado no me dejo nada.. asi que no se de que conjo hablas
+> 🙄 **Frustración** | ⚖️ **Respecto** | 🇪🇸 **Directo**
 
-en cambio vosotros gastas 1000 agentes en un dia para nada.. sabes cuanto cuesta eso??
+- Por favor... pagá la cuenta entonces, mamones. Dieciocho años y no me dejaste nada... así que no sé de qué conversas.
+- En cambio, vosotros gastáis 1000 agentes en un día para nada... ¿sabéis cuánto cuesta eso??
+- Pues eso es así.
+- Para mí el respeto significa mucho, así que... ¿qué me va a hacer con algo así? Tengo problemas hasta con mi vida...
+- El respeto puede influir mucho en el racismo, la democracia y similares... En eso hay mucho que hablar.
 
-pues eso es asi...
+**Key insight:** After twelve years of receiving nothing, patience evaporates fast. And respect isn't a vague, abstract value — it's what keeps racism at bay, what holds democracy together, what determines whether someone in front of you is a human or a "1000-agent" expense. If you want a hand out, you'd better have given something first.
 
 ---
 
