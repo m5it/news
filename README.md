@@ -36,6 +36,10 @@
 porfavor page la entonces mamones
 12 anos estado no me dejo nada.. asi que no se de que conjo hablas
 
+en cambio vosotros gastas 1000 agentes en un dia para nada.. sabes cuanto cuesta eso??
+
+pues eso es asi...
+
 ---
 
 ## 📰 noviembre 30, 2026 — interesting is ai profitable
