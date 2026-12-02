@@ -31,6 +31,20 @@
 
 ---
 
+## 📰 diciembre 02, 2026 — AIIA Tricks
+
+Useful variable to think on them:
+
+!SET AI_OPTIONS {"num_ctx":65536}
+!SET AI_THINK_LIMIT 65536
+!SET AI_CONTEXT_LIMIT 65536
+!SET AI_MAX_CONTENT_LEN 120000
+!SET AI_MAX_SESSION_LEN 12000000
+!SET AI_MODEL_TIMEOUT 180
+!SET AI_STREAM_TIMEOUT 180
+
+---
+
 ## 📰 diciembre 02, 2026 — para ir adelante 2
 
 <a href="https://www.youtube.com/watch?v=RCvCIKBuFjs">https://www.youtube.com/watch?v=RCvCIKBuFjs</a>
