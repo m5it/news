@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 02, 2026 — para ir adelante
+
+<a href="https://www.youtube.com/watch?v=CdNiTlph0Ak">https://www.youtube.com/watch?v=CdNiTlph0Ak</a>
+
+---
+
 ## 📰 diciembre 02, 2026 — noticia para ollama y todos que hacen modelos
 
 Aprende de "PrismLM" como hacen quantization. mas importante. asi que ninguno modelo no vale para nada que miras asi...
