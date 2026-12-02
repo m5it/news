@@ -31,6 +31,17 @@
 
 ---
 
+## ❤️ diciembre 02, 2026 — AIIA Framework is amazing!
+
+> 🤖 **AI** | 🔥 **Ollama** | ⚙️ **Framework**
+
+- <img src="pic/aiia_s1.jpg">
+- AIIA Works amazing!
+
+**Key insight:** Short and true. You set the context, timeouts, and Ollama host, you point it at the right model, and it just *works*. That's not a small thing — most AI setups are a pile of broken pieces you pray hold together. AIIA holding together on the first real run? That's worth the shout.
+
+---
+
 ## 📰 diciembre 02, 2026 — AIIA Tricks
 
 Useful variable to think on them:
