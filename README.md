@@ -31,6 +31,17 @@
 
 ---
 
+## 📰 diciembre 02, 2026 — o ayudar o quemar
+
+- Penso que a pobres se necessita ayudar si no tienes mas para pagar y mas tristesa para ver..
+- Simple para entender
+- Pero veo que nadie eso no entiende
+- Donde vamos y donde paramos?
+
+canciones de grandekos
+
+---
+
 ## 📰 diciembre 01, 2026 — que se perdio?
 
 > 🤷 **Directo** | 👶 **Juventud** | 🕰️ **Viejos**
