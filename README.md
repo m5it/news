@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 02, 2026 — noticia para ollama y todos que hacen modelos
+
+Aprende de "PrismLM" como hacen quantization. mas importante. asi que ninguno modelo no vale para nada que miras asi...
+
+---
+
 ## 📰 diciembre 02, 2026 — o ayudar o quemar
 
 - Penso que a pobres se necessita ayudar si no tienes mas para pagar y mas tristesa para ver..
