@@ -43,6 +43,14 @@ Useful variable to think on them:
 !SET AI_MODEL_TIMEOUT 180<br>
 !SET AI_STREAM_TIMEOUT 180<br>
 
+goes with
+
+export OLLAMA_CONTEXT_LENGTH 65536
+export OLLAMA_HOST=0.0.0.0:11434
+export OLLAMA_GO_TEMPLATE=1
+export OLLAMA_VULKAN=1
+etc...
+
 ---
 
 ## 📰 diciembre 02, 2026 — para ir adelante 2
