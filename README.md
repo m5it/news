@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 02, 2026 — para ir adelante 2
+
+<a href="https://www.youtube.com/watch?v=RCvCIKBuFjs">https://www.youtube.com/watch?v=RCvCIKBuFjs</a>
+
+---
+
 ## 📰 diciembre 02, 2026 — para ir adelante
 
 <a href="https://www.youtube.com/watch?v=CdNiTlph0Ak">https://www.youtube.com/watch?v=CdNiTlph0Ak</a>
