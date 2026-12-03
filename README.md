@@ -39,7 +39,7 @@
   - a) dinero (todos lo conocemos mejor)
   - b) cura, psicólogo y "amigos"
 
-- De *cura* he oído que "cierra puertas a la cara", y de psicólogos no tengo idea. Imagino que hace 20 años hacían lo mismo que hace hoy la cura.
+- De *cura* he oído que "cierra puertas a la cara", y de psicólogos no tengo idea. Imagino que hace 20 años hacían lo mismo que hace hoy el cura.
 
 - Me estoy planteando hacer un diagrama: un círculo o espirala de la vida de una persona, usando colores para dinero, cura, psicólogo y amigos.
 - Si uno lo piensa bien, sale un diagrama muy bueno... :)
