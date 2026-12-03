@@ -31,6 +31,23 @@
 
 ---
 
+## 📰 diciembre 03, 2026 — Como ayudar
+
+> 💡 **Ayuda** | 🧠 **Salud mental** | 🎨 **Diagrama**
+
+- De dos maneras:
+  - a) dinero (todos lo conocemos mejor)
+  - b) cura, psicólogo y "amigos"
+
+- De *cura* he oído que "cierra puertas a la cara", y de psicólogos no tengo idea. Imagino que hace 20 años hacían lo mismo que hace hoy la cura.
+
+- Me estoy planteando hacer un diagrama: un círculo o espirala de la vida de una persona, usando colores para dinero, cura, psicólogo y amigos.
+- Si uno lo piensa bien, sale un diagrama muy bueno... :)
+
+**Key insight:** Dos cosas solo. Dinero (la que todos entendemos de entrada), y apoyo real — cura, un buen psicólogo y amigos de verdad. Y el hecho de que un simple círculo o espirala cabga las cuatro y aun así se siente *completo*? Eso ya es todo el concepto en una sola forma. Si el diagramo te sale bien, es que el problema no era el trazo — era que tenías claro qué cabía dentro.
+
+---
+
 ## ❤️ diciembre 02, 2026 — AIIA Framework is amazing!
 
 > 🤖 **AI** | 🔥 **Ollama** | ⚙️ **Framework**
