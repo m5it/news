@@ -38,6 +38,9 @@
 - <img src="pic/aiia_works_s1.jpg">
 - :)*
 - <img src="pic/aiia_works_s2.jpg">
+<br>
+- <img src="pic/aiia_works_s3.jpg">
+<br>
 - If you need help, you know where to find me...
     (noticing that some models can load into CPU memory and other not.. These works little slower but can handle a lot bigger contexts...)
 
