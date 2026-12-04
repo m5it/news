@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — New / Old IPV6 bug (looks scarry)
+
+- Looks is found new problem in the wild:
+
+<a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html?m=1">https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html?m=1</a>
+
+---
+
 ## 📰 diciembre 04, 2026 — nada no importa que tu dices
 
 > 🗣️ **Directo** | 👀 **Observación** | 😤 **Frustración**
