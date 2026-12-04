@@ -31,6 +31,20 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — aiia
+
+> 🤖 **AI** | 🔥 **Ollama** | ⚙️ **AIIA**
+
+- <img src="pic/aiia_works_s1.jpg">
+- <br>
+- :)*
+- <br>
+- If you need help, you know where to find me...
+
+**Key insight:** Sometimes the best news post is just a screenshot, a grin, and an open door. AIIA works, the author is happy, and anyone who wants a hand on this stuff knows exactly where to knock. No explanation needed — the image and the smile are the whole review.
+
+---
+
 ## 📰 diciembre 04, 2026 — yo entiento jente
 
 > 🗣️ **Directo** | 😤 **Frustración**
