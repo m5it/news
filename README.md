@@ -37,6 +37,17 @@
 
 <a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html?m=1">https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html?m=1</a>
 
+Fixing kernels like this:
+Kernel branch 	First fixed release
+5.10 	5.10.275
+5.15 	5.15.226
+6.1 	6.1.193
+6.6 	6.6.163
+6.12 	6.12.119
+6.18 	6.18.65
+7.3 	7.3.6
+Mainline 	7.4-rc1
+
 ---
 
 ## 📰 diciembre 04, 2026 — nada no importa que tu dices
