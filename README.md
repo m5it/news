@@ -39,6 +39,8 @@
 
 - Me imagino que aora todos esperan mejor vida? :D
 
+- Y mejor vida es...: no tener frio en su casa? agua cada dia? me interesa saber que es mejor vida...
+
 **Key insight:** When the right stops being "a side" and becomes *home*, it's no longer a position — it's identity. And you can talk to someone at their front door all day; they're not at the window. Their thoughts aren't up for negotiation. And that final `:D`? That's not the smile of someone who's happy. That's the smile of someone who's stopped knocking and moved on.
 
 ---
