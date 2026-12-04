@@ -31,6 +31,16 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — yo entiento jente
+
+> 🗣️ **Directo** | 😤 **Frustración**
+
+- Sé que a jente le importa un pedazo si es izquierda o derecha.
+- Lo que importa a jente es que se lo escuche.
+- Mamonasos.
+
+---
+
 ## 📰 diciembre 04, 2026 — equivocar es humano pero saber y hacer es malo
 
 titulo dice todo
