@@ -31,6 +31,15 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — camuflar es crimen
+
+> ⚖️ **Política** | 🗣️ **Directo**
+
+- Camuflar es un crimen, lo mismo que mentir. Quien no entiende eso, lo siento. Es falta de esqueleto.
+- Y el crimen para políticos no es aceptable. No para nadie, pero para un presidente, tanto menos. :x
+
+---
+
 ## 📰 diciembre 04, 2026 — comming soon three plants
 
 # Comming soon three plants to buy (with photos soon):<br>
