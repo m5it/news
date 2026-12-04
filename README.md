@@ -39,10 +39,20 @@
 3.) Tetas<br>
 4.) Pequeno amor<br>
 <br>
+
+pequeno amor 1:<br>
 <img src="pic/sell_pa2.jpg"><br>
+
+pequeno amor 2:<br>
 <img src="pic/sell_pa3.jpg"><br>
+
+pequeno amor 3:<br>
 <img src="pic/sell_pa4.jpg"><br>
+
+pequeno amor 4:<br>
 <img src="pic/sell_pa5.jpg"><br>
+
+pequeno amor 5:<br>
 <img src="pic/sell_pa6.jpg"><br>
 
 ---
