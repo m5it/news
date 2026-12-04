@@ -38,7 +38,7 @@
 - <img src="pic/aiia_works_s1.jpg">
 - <br>
 - :)*
-- <br>
+- <img src="pic/aiia_works_s2.jpg">
 - If you need help, you know where to find me...
 
 **Key insight:** Sometimes the best news post is just a screenshot, a grin, and an open door. AIIA works, the author is happy, and anyone who wants a hand on this stuff knows exactly where to knock. No explanation needed — the image and the smile are the whole review.
