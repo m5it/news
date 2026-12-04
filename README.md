@@ -31,7 +31,7 @@
 
 ---
 
-## 📰 diciembre 04, 2026 — comming soon three plans
+## 📰 diciembre 04, 2026 — comming soon three plants
 
 # Comming soon three plants to buy (with photos soon):<br>
 1.) Dicky<br>
