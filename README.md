@@ -31,6 +31,16 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — nada no importa que tu dices
+
+> 🗣️ **Directo** | 👀 **Observación** | 😤 **Frustración**
+
+- Veo que la gente ve así: que la derecha es su salvador, y no veo que algo pueda cambiar sus pensamientos. :D
+
+**Key insight:** When the right stops being "a side" and becomes *home*, it's no longer a position — it's identity. And you can talk to someone at their front door all day; they're not at the window. Their thoughts aren't up for negotiation. And that final `:D`? That's not the smile of someone who's happy. That's the smile of someone who's stopped knocking and moved on.
+
+---
+
 ## 📰 diciembre 03, 2026 — Como ayudar
 
 > 💡 **Ayuda** | 🧠 **Salud mental** | 🎨 **Diagrama**
