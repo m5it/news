@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 04, 2026 — equivocar es humano pero saber y hacer es malo
+
+titulo dice todo
+
+---
+
 ## 📰 diciembre 04, 2026 — camuflar es crimen
 
 > ⚖️ **Política** | 🗣️ **Directo**
