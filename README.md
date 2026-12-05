@@ -31,6 +31,15 @@
 
 ---
 
+## 📰 diciembre 05, 2026 — part 3
+
+> 🎬 **YouTube** | 🗣️ **Directo**
+
+- para todos pringaos como yo
+- [youtube](https://www.youtube.com/watch?v=s3KJeWBYIrk)
+
+---
+
 ## 📰 diciembre 05, 2026 — Russia and Microsoft
 
 - Didnt think russia is using microsoft but yes, looks they do:
