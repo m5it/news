@@ -31,6 +31,13 @@
 
 ---
 
+## 📰 diciembre 05, 2026 — Russia and Microsoft
+
+- Didnt think russia is using microsoft but yes, looks they do:
+<a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html?m=1">https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html?m=1</a>
+
+---
+
 ## 📰 diciembre 04, 2026 — just another new
 
 - <a href="https://en.wikipedia.org/wiki/Philip_Richardson">https://en.wikipedia.org/wiki/Philip_Richardson</a>
