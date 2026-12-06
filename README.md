@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 06, 2026 — grandekos updates
+
+wow we are updated
+
+<img src="pic/grandekos_v7.0_1.jpg">
+
+---
+
 ## 📰 diciembre 06, 2026 — AIIA Works!
 
 > 🤖 **AI** | 🛠️ **AIIA**
