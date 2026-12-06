@@ -31,6 +31,18 @@
 
 ---
 
+## 📰 diciembre 06, 2026 — AIIA Works!
+
+> 🤖 **AI** | 🛠️ **AIIA**
+
+- That AI works, we all know. But that the AIIA Framework works the way we imagined it... that's something not everyone gets... Well, it does. Works as in dreams... You can see what it writes..! :D
+
+<img src="pic/aiia_works_s4.jpg"><br>
+
+**Key insight:** You don't need a whiteboard or a ten-point roadmap to prove a framework works. A screenshot, a grin, and "you can see for yourself" — that's the whole review. It's not a beta note or a "coming soon" post. The thing is on your screen, writing, *now*. That's the door opening.
+
+---
+
 ## 📰 diciembre 05, 2026 — part 3
 
 > 🎬 **YouTube** | 🗣️ **Directo**
