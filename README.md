@@ -37,6 +37,7 @@
 
 - That AI works, we all know. But that the AIIA Framework works the way we imagined it... that's something not everyone gets... Well, it does. Works as in dreams... You can see what it writes..! :D
 - But problem got with upgrades. One way or another.. for now dont have perfect way for upgrades from dev to pub...
+Works as in dreams but looks we need to expand the dreams !!! :D
 
 <img src="pic/aiia_works_s4.jpg"><br>
 
