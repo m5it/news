@@ -31,24 +31,6 @@
 
 ---
 
-## 📰 diciembre 06, 2026 — porque gano derecha
-
-> 📰 **Local** | 🗣️ **Directo** | 😤 **Corrupción**
-
-- Por noticias locales: estas noticias no están en internet, están solo para gente que las lee, como antes se hacía... de papel a ojos...
-- Pues ahí hay mucha corrupción.
-
-**Key insight:** When the news only reaches you through someone reading a paper aloud, the gap between "published" and "spoken" tells you who this story is really for. And the corruption underneath doesn't need to be online to be real — it just needs to be closer than your screen.
-
----
-
-## 📰 diciembre 06, 2026 — maybe i move back to slovenia
-
-after seeing these.. it make me think to move back to ezlovenia.. is better then this man.. loL
-look like hitler mafia
-
----
-
 ## 📰 diciembre 05, 2026 — part 3
 
 > 🎬 **YouTube** | 🗣️ **Directo**
