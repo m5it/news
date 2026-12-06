@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 06, 2026 — porque gano derecha
+
+por noticia locales, estas noticias no estan en internet estan solo para jente que los le como antes se hago.. de papel a ojos.. pues ally hay mucho corupcion
+
+---
+
 ## 📰 diciembre 06, 2026 — maybe i move back to slovenia
 
 after seeing these.. it make me think to move back to ezlovenia.. is better then this man.. loL
