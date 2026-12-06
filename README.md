@@ -34,6 +34,7 @@
 ## 📰 diciembre 06, 2026 — maybe i move back to slovenia
 
 after seeing these.. it make me think to move back to ezlovenia.. is better then this man.. loL
+look like hitler mafia
 
 ---
 
