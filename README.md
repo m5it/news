@@ -33,7 +33,12 @@
 
 ## 📰 diciembre 06, 2026 — porque gano derecha
 
-por noticia locales, estas noticias no estan en internet estan solo para jente que los le como antes se hago.. de papel a ojos.. pues ally hay mucho corupcion
+> 📰 **Local** | 🗣️ **Directo** | 😤 **Corrupción**
+
+- Por noticias locales: estas noticias no están en internet, están solo para gente que las lee, como antes se hacía... de papel a ojos...
+- Pues ahí hay mucha corrupción.
+
+**Key insight:** When the news only reaches you through someone reading a paper aloud, the gap between "published" and "spoken" tells you who this story is really for. And the corruption underneath doesn't need to be online to be real — it just needs to be closer than your screen.
 
 ---
 
