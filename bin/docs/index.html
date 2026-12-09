@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Index</title><style>
+:root{--bg:#111827;--card:#1f2937;--bar:#374151;--tx:#e5e7eb;--mut:#9ca3af;
+--hl:#f59e0b;--code:#0d1117;--search:#1e293b;--add:#86efac;--rem:#fca5a5;--upd:#facc15;
+--src-tx:#d1d5db;--diff-before-bg:#3b1f1f;--diff-before-tx:#fca5a5;--diff-after-bg:#123b26;--diff-after-tx:#86efac}
+[data-theme="light"]{--bg:#f9fafb;--card:#ffffff;--bar:#e5e7eb;--tx:#111827;
+--mut:#6b7280;--hl:#b45309;--code:#f3f4f6;--search:#f3f4f6;--add:#15803d;--rem:#b91c1c;--upd:#92400e;
+--src-tx:#374151;--diff-before-bg:#fee2e2;--diff-before-tx:#b91c1c;--diff-after-bg:#dcfce7;--diff-after-tx:#15803d}
+[data-theme="contrast"]{--bg:#000000;--card:#111111;--bar:#555555;--tx:#ffffff;
+--mut:#cccccc;--hl:#ffd60a;--code:#000000;--search:#000000;--add:#39ff14;--rem:#ff3b30;--upd:#ffe600;
+--src-tx:#ffffff;--diff-before-bg:#4a0a0a;--diff-before-tx:#ff9d8f;--diff-after-bg:#0a4a1a;--diff-after-tx:#7cf1a8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx)}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.5rem 4rem}
+nav{position:sticky;top:0;background:var(--card);padding:.6rem 1.5rem;
+display:flex;gap:1.2rem;z-index:10;border-bottom:1px solid var(--bar)}
+nav a{color:var(--mut);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--hl)}
+header{text-align:center;padding:2rem 0 1.5rem}
+header h1{font-size:2.4rem;color:var(--hl)}
+header p{color:var(--mut);margin-top:.4rem}
+.badge{display:inline-block;padding:.2rem .7rem;border-radius:999px;
+font-size:.78rem;margin:.2rem .15rem 0;font-weight:600;color:#111}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem 1.4rem;
+ margin:.9rem 0 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--hl);font-weight:700}
+.stat span{font-size:.7rem;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}.stat a{display:block;font-size:1.5rem;color:var(--hl);font-weight:700;text-decoration:none}.stat a:hover{color:#fbbf24}
+.section-label{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}.link-grid{display:flex;flex-wrap:wrap;gap:.4rem}.link-badge{display:inline-block;padding:.2rem .6rem;border:1px solid var(--bar);border-radius:6px;background:var(--card);color:var(--tx);text-decoration:none;font-size:.85em}.link-badge:hover{border-color:var(--hl);color:var(--hl)}
+section{margin:2.2rem 0}
+h2{font-size:1.35rem;margin-bottom:.9rem}
+h3{font-size:1.1rem;margin:.8rem 0 .3rem}
+pre,code{background:var(--code);padding:.35rem .55rem;border-radius:6px;
+font:.88em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto}
+code{color:var(--hl)}
+table{width:100%;border-collapse:collapse;margin:.6rem 0}
+th,td{padding:.55rem .8rem;text-align:left;border-bottom:1px solid var(--bar)}
+th{background:var(--bar)}
+.tree{background:var(--code);padding:1rem;border-radius:6px;
+font:.88em ui-monospace,monospace;white-space:pre;max-height:30vh;overflow:auto}
+.api-entry{border:1px solid var(--bar);border-radius:8px;
+padding:1rem 1.2rem;margin:1rem 0;background:var(--card)}
+.search-box{max-width:640px;margin:1.5rem auto}
+.search-input{position:relative}
+.search-input input{width:100%;display:block;padding:.7rem 1rem .7rem 3.3rem;
+background:var(--search);border:1px solid var(--bar);border-radius:8px;
+color:var(--tx);font-size:1rem;outline:none}
+.search-input input:focus{border-color:var(--hl)}
+.search-input .search-ico{position:absolute;left:.7rem;top:50%;
+transform:translateY(-50%);color:var(--mut);font-size:.85em;
+pointer-events:none;white-space:nowrap}
+.search-results{color:var(--mut);font-size:.85rem;margin-top:.4rem}
+/* icon & results handled above */
+.hidden{display:none}
+.lang-dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;
+margin-right:.4rem;vertical-align:middle}
+.change-banner{background:var(--card);border:1px solid var(--bar);
+border-radius:8px;padding:1rem 1.2rem;margin:1.2rem auto;max-width:760px}
+.change-list{list-style:none;padding:0}
+.change{display:flex;align-items:center;gap:.5rem;padding:.5rem .6rem;background:var(--card);
+border:1px solid var(--bar);border-radius:8px;margin:.4rem 0;font-size:.95em;flex-wrap:wrap}
+.change-icon{min-width:1ch}
+.change-kind{font-weight:700;min-width:11ch}
+.change-path{color:var(--mut);font:.8em ui-monospace,monospace}
+.change-symbol{color:var(--tx);font-weight:600}
+.change-detail{color:var(--mut);font-size:.9em}
+.change-group{font-weight:700;margin:.4rem 0}
+.change-group b{color:var(--hl)}.vrow{border:1px solid var(--bar);border-radius:8px;background:var(--card);padding:.6rem .8rem;margin:.4rem 0}.vrow-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}.vrow-delta{color:var(--mut);font-size:.85em;margin-top:.2rem}.v-badge{display:inline-block;padding:.1rem .5rem;border-radius:999px;font-size:.75em;font-weight:700}.v-link{color:var(--hl);font-size:.85em;text-decoration:none}.v-link:hover{color:#fbbf24}
+.diff{margin-top:.35rem}
+.diff-row{font:.85em ui-monospace,monospace;padding:.2rem .5rem;border-radius:6px;
+overflow-x:auto;max-width:100%}
+.diff-row.before{background:var(--diff-before-bg);color:var(--diff-before-tx)}
+.diff-row.after{background:var(--diff-after-bg);color:var(--diff-after-tx)}
+/* Source blocks */
+.src-details{border:1px solid var(--bar);border-radius:8px;background:var(--card)}
+.src-details summary{padding:.4rem .8rem;font-size:.95em}
+.src{margin:0;max-height:40vh;overflow:auto;background:var(--code);color:var(--src-tx)}
+.src-index{border:1px solid var(--bar);border-radius:8px;background:var(--card);
+ margin:.4rem 0;max-width:100%}
+.src-index summary{padding:.4rem .8rem;font-size:.95em;cursor:pointer;
+ font-weight:600;color:var(--hl);user-select:none}
+.src-fs-btn{background:var(--bar);color:var(--hl);border:1px solid var(--bar);border-radius:6px;padding:0 .4rem;font-size:.8em;cursor:pointer;margin-left:.5rem}
+.src-fs-btn:hover{background:var(--hl);color:#111}
+.src-fs-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1000;display:flex;padding:1rem}
+.src-fs-inner{position:relative;width:100%;height:100%;background:var(--card);border:1px solid var(--bar);border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
+.src-fs-bar{display:flex;justify-content:space-between;align-items:center;padding:.4rem .8rem;border-bottom:1px solid var(--bar)}
+.src-fs-close{cursor:pointer;background:var(--bar);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.2rem .7rem;font-size:.9em}
+.src-fs-close:hover{background:var(--hl);color:#111}
+ .src-fs{flex:1;overflow:auto;background:var(--code);color:var(--src-tx);margin:0;padding:.6rem;font:.9em ui-monospace,Menlo,monospace}
+ footer{text-align:center;color:var(--mut);font-size:.72rem;padding:1.4rem 0 1.6rem;letter-spacing:.04em}
+ footer b{color:var(--hl);font-weight:700}
+</style></head><body><nav><a href="index.html">← Index</a><a href="api.html">API</a><a href="readme.html">README</a><a href="changes.html">Changes</a><a href="versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1>⚑ bin</h1><p>Auto-generated documentation</p><span class="badge" style="background:#e4e6eb"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON  2</span><span class="badge" style="background:#374151;color:#fff">2 files</span><span class="badge" style="background:#374151;color:#fff">7 types</span><span class="badge" style="background:#374151;color:#fff">43 functions</span><div class="stats"><div class="stat"><a href="#files">2</a><span>Files</span></div><div class="stat"><a href="#types">7</a><span>Types</span></div><div class="stat"><a href="#functions">43</a><span>Functions</span></div><div class="stat"><b>2498</b><span>Lines</span></div><div class="stat"><b>117.4 KB</b><span>Size</span></div><div class="stat"><b>1</b><span>Languages</span></div></div></header><section><div class="section-label">Languages</div><span class="badge" style="background:#e4e6eb"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON  2</span></section><section><div class="section-label">Repository</div><pre class="tree">  python  news_editor.py
+  python  news_parser.py</pre></section><section id="files"><div class="section-label">Files</div><table><tr><th>Lang</th><th>File</th><th>Path</th><th>Types</th><th>Fns</th><th>Lines</th><th>Size</th></tr><tr><td><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON </td><td><a href="api/news_editor.html">news_editor</a></td><td>news_editor.py</td><td>6</td><td>41</td><td>1841</td><td>90.7</td></tr><tr><td><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON </td><td><a href="api/news_parser.html">news_parser</a></td><td>news_parser.py</td><td>1</td><td>2</td><td>657</td><td>26.7</td></tr></table></section><section id="types"><div class="section-label">All Types (7)</div><div class="link-grid"><a href="api/news_editor.html#class-OllamaWorker" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.OllamaWorker</a><a href="api/news_editor.html#class-OllamaModelsWorker" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.OllamaModelsWorker</a><a href="api/news_editor.html#class-ServerDialog" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.ServerDialog</a><a href="api/news_editor.html#class-AISettingsDialog" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.AISettingsDialog</a><a href="api/news_editor.html#class-ArchiveDialog" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.ArchiveDialog</a><a href="api/news_editor.html#class-MainWindow" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.MainWindow</a><a href="api/news_parser.html#class-NewsEntry" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser.NewsEntry</a></div></section><section id="functions"><div class="section-label">All Functions (43)</div><div class="link-grid"><a href="api/news_editor.html#func-__init__" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.__init__</a><a href="api/news_editor.html#func-showEvent" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.showEvent</a><a href="api/news_editor.html#func-closeEvent" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.closeEvent</a><a href="api/news_editor.html#func-_select_entry_in_tree" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor._select_entry_in_tree</a><a href="api/news_editor.html#func-rebuild_tree" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.rebuild_tree</a><a href="api/news_editor.html#func-toggle_news_list" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.toggle_news_list</a><a href="api/news_editor.html#func-_is_dirty" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor._is_dirty</a><a href="api/news_editor.html#func-on_tree_clicked" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_tree_clicked</a><a href="api/news_editor.html#func-on_tree_context" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_tree_context</a><a href="api/news_editor.html#func-set_as_ai_example" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.set_as_ai_example</a><a href="api/news_editor.html#func-new_category" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.new_category</a><a href="api/news_editor.html#func-new_file" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.new_file</a><a href="api/news_editor.html#func-delete_selected" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.delete_selected</a><a href="api/news_editor.html#func-rename_selected" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.rename_selected</a><a href="api/news_editor.html#func-new_entry_in_current" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.new_entry_in_current</a><a href="api/news_editor.html#func-_update_mode_label" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor._update_mode_label</a><a href="api/news_editor.html#func-delete_entry" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.delete_entry</a><a href="api/news_editor.html#func-fix_separators" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.fix_separators</a><a href="api/news_editor.html#func-archive_dialog" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.archive_dialog</a><a href="api/news_editor.html#func-_write_entries_back" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor._write_entries_back</a><a href="api/news_editor.html#func-create_new_entry" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.create_new_entry</a><a href="api/news_editor.html#func-update_selected_entry" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.update_selected_entry</a><a href="api/news_editor.html#func-save_current" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.save_current</a><a href="api/news_editor.html#func-repl" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.repl</a><a href="api/news_editor.html#func-repl" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.repl</a><a href="api/news_editor.html#func-update_preview" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.update_preview</a><a href="api/news_editor.html#func-refresh_server_combo" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.refresh_server_combo</a><a href="api/news_editor.html#func-on_server_changed" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_server_changed</a><a href="api/news_editor.html#func-on_model_changed" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_model_changed</a><a href="api/news_editor.html#func-edit_ai_settings" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.edit_ai_settings</a><a href="api/news_editor.html#func-manage_servers" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.manage_servers</a><a href="api/news_editor.html#func-test_connection" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.test_connection</a><a href="api/news_editor.html#func-refresh_models" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.refresh_models</a><a href="api/news_editor.html#func-_on_models" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor._on_models</a><a href="api/news_editor.html#func-send_ai" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.send_ai</a><a href="api/news_editor.html#func-on_ai_chunk" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_ai_chunk</a><a href="api/news_editor.html#func-on_ai_done" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_ai_done</a><a href="api/news_editor.html#func-on_ai_error" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.on_ai_error</a><a href="api/news_editor.html#func-apply_ai_to_fields" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.apply_ai_to_fields</a><a href="api/news_editor.html#func-print_help" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.print_help</a><a href="api/news_editor.html#func-main" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor.main</a><a href="api/news_parser.html#func-repl" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser.repl</a><a href="api/news_parser.html#func-dt_key" class="link-badge"><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser.dt_key</a></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-09 06:57:37</footer><script>
+(function(){
+  var KEY='kosgendoc-theme';
+  var THEMES=['dark','light','contrast'];
+  function curTheme(){return document.documentElement.getAttribute('data-theme');}
+  function apply(t){
+    t=THEMES.indexOf(t)>-1?t:null;
+    if(t){document.documentElement.setAttribute('data-theme',t);
+      try{localStorage.setItem(KEY,t);}catch(e){}}
+    else{document.documentElement.removeAttribute('data-theme');
+      try{localStorage.removeItem(KEY);}catch(e){}}
+  }
+  var saved=null;
+  try{saved=localStorage.getItem(KEY);}catch(e){}
+  if(!saved){
+    var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+    saved=dark?'dark':'light';
+  }
+  apply(saved);
+  var sel=document.querySelector('#theme-select');
+  if(sel){
+    sel.value=THEMES.indexOf(curTheme())>-1?curTheme():'light';
+    sel.addEventListener('change',function(){apply(sel.value);});
+  }
+})();
+
+(function(){
+  function openFullscreen(pre){
+    if(!pre)return;
+    var code=pre.innerHTML;
+    var overlay=document.createElement('div');
+    overlay.className='src-fs-overlay';
+    overlay.innerHTML=
+      '<div class="src-fs-inner">'
+      +'<div class="src-fs-bar"><span>Source</span>'
+      +'<button type="button" class="src-fs-close" title="Close">&#x2715;</button>'
+      +'</div>'
+      +'<pre class="src-fs">'+code+'</pre>'
+      +'</div>';
+    document.body.appendChild(overlay);
+    overlay.querySelector('.src-fs-close').addEventListener('click',function(){overlay.remove();});
+    overlay.addEventListener('click',function(e){if(e.target===overlay){overlay.remove();}});
+    document.addEventListener('keydown',function(k){if(k.key==='Escape'){overlay.remove();}}, {once:true});
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.src-fs-btn');
+    if(btn){
+      e.preventDefault();
+      e.stopPropagation();
+      var dl=btn.closest('details');
+      var pre=dl?dl.querySelector('pre.src'):null;
+      openFullscreen(pre);
+    }
+  });
+})();
+</script></body></html>

@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 09, 2026 — Our Reflection
+
+Our Reflection of good people
+
+<img src="pic/ourmirror1.jpg">
+
+---
+
 ## 📰 diciembre 06, 2026 — grandekos updates
 
 wow we are updated

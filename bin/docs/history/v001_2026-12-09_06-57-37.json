@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-09 06:57:37",
+  "modules": {
+    "news_editor": {
+      "rel": "news_editor.py",
+      "lang": "python",
+      "doc": "news_editor.py — PyQt5 lightweight editor for news repo\n- Left: TreeView (categories + entries + detail files) — all dirs are tags\n- Right: Top = AI chat (left history / right input), Bottom = Preview + Edit Form\n- Ollama local support with multiple servers (192.168.1.1, 192.168.0.1, localhost)\n- Lightweight: no heavy deps, QThread for Ollama, lazy file loading",
+      "classes": {
+        "OllamaWorker": {
+          "params": "QThread",
+          "doc": "Archive: selected / previous month / by month / older than date — tags preserved",
+          "methods": {
+            "__init__": {
+              "params": "(self, server_url, model, prompt, context=\"\")",
+              "doc": ""
+            },
+            "run": {
+              "params": "(self)",
+              "doc": ""
+            }
+          }
+        },
+        "OllamaModelsWorker": {
+          "params": "QThread",
+          "doc": "Archive: selected / previous month / by month / older than date — tags preserved",
+          "methods": {
+            "__init__": {
+              "params": "(self, server_url)",
+              "doc": ""
+            },
+            "run": {
+              "params": "(self)",
+              "doc": ""
+            }
+          }
+        },
+        "ServerDialog": {
+          "params": "QDialog",
+          "doc": "Archive: selected / previous month / by month / older than date — tags preserved",
+          "methods": {
+            "__init__": {
+              "params": "(self, cfg, parent=None)",
+              "doc": ""
+            },
+            "refresh_list": {
+              "params": "(self)",
+              "doc": ""
+            },
+            "add_srv": {
+              "params": "(self)",
+              "doc": ""
+            },
+            "remove_srv": {
+              "params": "(self)",
+              "doc": ""
+            },
+            "edit_srv": {
+              "params": "(self)",
+              "doc": ""
+            }
+          }
+        },
+        "AISettingsDialog": {
+          "params": "QDialog",
+          "doc": "Archive: selected / previous month / by month / older than date — tags preserved",
+          "methods": {
+            "__init__": {
+              "params": "(self, cfg, parent=None)",
+              "doc": ""
+            },
+            "on_example_picked": {
+              "params": "(self, idx)",
+              "doc": ""
+            },
+            "get_data": {
+              "params": "(self)",
+              "doc": ""
+            }
+          }
+        },
+        "ArchiveDialog": {
+          "params": "QDialog",
+          "doc": "Archive: selected / previous month / by month / older than date — tags preserved",
+          "methods": {
+            "__init__": {
+              "params": "(self, current_path: Path, entries, parent=None)",
+              "doc": ""
+            },
+            "pick": {
+              "params": "()",
+              "doc": ""
+            },
+            "update_preview": {
+              "params": "()",
+              "doc": ""
+            },
+            "get_params": {
+              "params": "(self)",
+              "doc": ""
+            }
+          }
+        },
+        "MainWindow": {
+          "params": "QMainWindow",
+          "doc": "After save, re-select the saved entry in tree.",
+          "methods": {
+            "__init__": {
+              "params": "(self)",
+              "doc": "After save, re-select the saved entry in tree."
+            },
+            "showEvent": {
+              "params": "(self, event)",
+              "doc": "After save, re-select the saved entry in tree."
+            },
+            "closeEvent": {
+              "params": "(self, event)",
+              "doc": "After save, re-select the saved entry in tree."
+            },
+            "_select_entry_in_tree": {
+              "params": "(self, path: Path, index: int | None)",
+              "doc": "After save, re-select the saved entry in tree."
+            },
+            "rebuild_tree": {
+              "params": "(self)",
+              "doc": "Check if editor has unsaved changes vs current loaded entry"
+            },
+            "toggle_news_list": {
+              "params": "(self)",
+              "doc": "Check if editor has unsaved changes vs current loaded entry"
+            },
+            "_is_dirty": {
+              "params": "(self)",
+              "doc": "Check if editor has unsaved changes vs current loaded entry"
+            },
+            "on_tree_clicked": {
+              "params": "(self, idx: QModelIndex)",
+              "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+            },
+            "on_tree_context": {
+              "params": "(self, pos)",
+              "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+            },
+            "set_as_ai_example": {
+              "params": "(self, entry_or_path)",
+              "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+            },
+            "new_category": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "new_file": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "delete_selected": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "rename_selected": {
+              "params": "(self, item, data)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "new_entry_in_current": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "_update_mode_label": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "delete_entry": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "fix_separators": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "archive_dialog": {
+              "params": "(self)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "_write_entries_back": {
+              "params": "(self, path: Path, entries, original_content: str)",
+              "doc": "Rewrite README file preserving header/footer around entries."
+            },
+            "create_new_entry": {
+              "params": "(self)",
+              "doc": "Explicit create — never overwrites, always inserts new"
+            },
+            "update_selected_entry": {
+              "params": "(self)",
+              "doc": "Explicit update — only if entry selected, never creates"
+            },
+            "save_current": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "repl": {
+              "params": "(m)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "update_preview": {
+              "params": "(self, detail_mode=False)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "refresh_server_combo": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "on_server_changed": {
+              "params": "(self, idx)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "on_model_changed": {
+              "params": "(self, txt)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "edit_ai_settings": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "manage_servers": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "test_connection": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "refresh_models": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "_on_models": {
+              "params": "(self, models)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "send_ai": {
+              "params": "(self, preset: str | None)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "on_ai_chunk": {
+              "params": "(self, text)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "on_ai_done": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "on_ai_error": {
+              "params": "(self, msg)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "apply_ai_to_fields": {
+              "params": "(self)",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "print_help": {
+              "params": "()",
+              "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+            },
+            "main": {
+              "params": "()",
+              "doc": ""
+            }
+          }
+        }
+      },
+      "funcs": {
+        "__init__": {
+          "params": "(self)",
+          "doc": "After save, re-select the saved entry in tree."
+        },
+        "showEvent": {
+          "params": "(self, event)",
+          "doc": "After save, re-select the saved entry in tree."
+        },
+        "closeEvent": {
+          "params": "(self, event)",
+          "doc": "After save, re-select the saved entry in tree."
+        },
+        "_select_entry_in_tree": {
+          "params": "(self, path: Path, index: int | None)",
+          "doc": "After save, re-select the saved entry in tree."
+        },
+        "rebuild_tree": {
+          "params": "(self)",
+          "doc": "Check if editor has unsaved changes vs current loaded entry"
+        },
+        "toggle_news_list": {
+          "params": "(self)",
+          "doc": "Check if editor has unsaved changes vs current loaded entry"
+        },
+        "_is_dirty": {
+          "params": "(self)",
+          "doc": "Check if editor has unsaved changes vs current loaded entry"
+        },
+        "on_tree_clicked": {
+          "params": "(self, idx: QModelIndex)",
+          "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+        },
+        "on_tree_context": {
+          "params": "(self, pos)",
+          "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+        },
+        "set_as_ai_example": {
+          "params": "(self, entry_or_path)",
+          "doc": "Right-click → Set as AI example: saves to config without overwriting editor draft"
+        },
+        "new_category": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "new_file": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "delete_selected": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "rename_selected": {
+          "params": "(self, item, data)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "new_entry_in_current": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "_update_mode_label": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "delete_entry": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "fix_separators": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "archive_dialog": {
+          "params": "(self)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "_write_entries_back": {
+          "params": "(self, path: Path, entries, original_content: str)",
+          "doc": "Rewrite README file preserving header/footer around entries."
+        },
+        "create_new_entry": {
+          "params": "(self)",
+          "doc": "Explicit create — never overwrites, always inserts new"
+        },
+        "update_selected_entry": {
+          "params": "(self)",
+          "doc": "Explicit update — only if entry selected, never creates"
+        },
+        "save_current": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "repl": {
+          "params": "(m)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "update_preview": {
+          "params": "(self, detail_mode=False)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "refresh_server_combo": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "on_server_changed": {
+          "params": "(self, idx)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "on_model_changed": {
+          "params": "(self, txt)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "edit_ai_settings": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "manage_servers": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "test_connection": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "refresh_models": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "_on_models": {
+          "params": "(self, models)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "send_ai": {
+          "params": "(self, preset: str | None)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "on_ai_chunk": {
+          "params": "(self, text)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "on_ai_done": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "on_ai_error": {
+          "params": "(self, msg)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "apply_ai_to_fields": {
+          "params": "(self)",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "print_help": {
+          "params": "()",
+          "doc": "news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)\nUsage:\n  python news_editor.py [options]\n\nOptions:\n  --version           Show version\n  --help, -h          Show this help\n  --debug             Enable debug prints + /tmp/news_editor_debug.log\n  -p, --path PATH     News folder path (default: current dir)\n  --config PATH       Use custom config file (default: ~/.config/gitnewsadmin/config.json)\n  --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)\n  --model NAME        Override model (e.g. ministral-3:latest)"
+        },
+        "main": {
+          "params": "()",
+          "doc": ""
+        }
+      }
+    },
+    "news_parser": {
+      "rel": "news_parser.py",
+      "lang": "python",
+      "doc": "news_parser.py — robust parser/normalizer for news project.\n\nHandles:\n- README.md, README_TECH.md, README_SPORT.md, any README_*.md\n- DETAIL dirs: TECH/, SPORT/, DEFAULT/, PRIVATE/, root *.md files\n- Separation bug: -- (2 dashes) vs --- (3 dashes), plus spacing variations\n- Header normalization: # -> ## (old entries used single #)\n- Extracts: date, title, emoji, tags, body, key_insight, links",
+      "classes": {
+        "NewsEntry": {
+          "params": "",
+          "doc": "Serialize back to normalized markdown block (no trailing separator).",
+          "methods": {
+            "repl": {
+              "params": "(m)",
+              "doc": "Parse markdown content into NewsEntry list. Handles normalized + legacy."
+            },
+            "dt_key": {
+              "params": "(e)",
+              "doc": ""
+            }
+          }
+        }
+      },
+      "funcs": {
+        "repl": {
+          "params": "(m)",
+          "doc": "Parse markdown content into NewsEntry list. Handles normalized + legacy."
+        },
+        "dt_key": {
+          "params": "(e)",
+          "doc": ""
+        }
+      }
+    }
+  },
+  "change_summary": {}
+}

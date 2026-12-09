@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Module: news_parser</title><style>
+:root{--bg:#111827;--card:#1f2937;--bar:#374151;--tx:#e5e7eb;--mut:#9ca3af;
+--hl:#f59e0b;--code:#0d1117;--search:#1e293b;--add:#86efac;--rem:#fca5a5;--upd:#facc15;
+--src-tx:#d1d5db;--diff-before-bg:#3b1f1f;--diff-before-tx:#fca5a5;--diff-after-bg:#123b26;--diff-after-tx:#86efac}
+[data-theme="light"]{--bg:#f9fafb;--card:#ffffff;--bar:#e5e7eb;--tx:#111827;
+--mut:#6b7280;--hl:#b45309;--code:#f3f4f6;--search:#f3f4f6;--add:#15803d;--rem:#b91c1c;--upd:#92400e;
+--src-tx:#374151;--diff-before-bg:#fee2e2;--diff-before-tx:#b91c1c;--diff-after-bg:#dcfce7;--diff-after-tx:#15803d}
+[data-theme="contrast"]{--bg:#000000;--card:#111111;--bar:#555555;--tx:#ffffff;
+--mut:#cccccc;--hl:#ffd60a;--code:#000000;--search:#000000;--add:#39ff14;--rem:#ff3b30;--upd:#ffe600;
+--src-tx:#ffffff;--diff-before-bg:#4a0a0a;--diff-before-tx:#ff9d8f;--diff-after-bg:#0a4a1a;--diff-after-tx:#7cf1a8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx)}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.5rem 4rem}
+nav{position:sticky;top:0;background:var(--card);padding:.6rem 1.5rem;
+display:flex;gap:1.2rem;z-index:10;border-bottom:1px solid var(--bar)}
+nav a{color:var(--mut);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--hl)}
+header{text-align:center;padding:2rem 0 1.5rem}
+header h1{font-size:2.4rem;color:var(--hl)}
+header p{color:var(--mut);margin-top:.4rem}
+.badge{display:inline-block;padding:.2rem .7rem;border-radius:999px;
+font-size:.78rem;margin:.2rem .15rem 0;font-weight:600;color:#111}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem 1.4rem;
+ margin:.9rem 0 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--hl);font-weight:700}
+.stat span{font-size:.7rem;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}.stat a{display:block;font-size:1.5rem;color:var(--hl);font-weight:700;text-decoration:none}.stat a:hover{color:#fbbf24}
+.section-label{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}.link-grid{display:flex;flex-wrap:wrap;gap:.4rem}.link-badge{display:inline-block;padding:.2rem .6rem;border:1px solid var(--bar);border-radius:6px;background:var(--card);color:var(--tx);text-decoration:none;font-size:.85em}.link-badge:hover{border-color:var(--hl);color:var(--hl)}
+section{margin:2.2rem 0}
+h2{font-size:1.35rem;margin-bottom:.9rem}
+h3{font-size:1.1rem;margin:.8rem 0 .3rem}
+pre,code{background:var(--code);padding:.35rem .55rem;border-radius:6px;
+font:.88em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto}
+code{color:var(--hl)}
+table{width:100%;border-collapse:collapse;margin:.6rem 0}
+th,td{padding:.55rem .8rem;text-align:left;border-bottom:1px solid var(--bar)}
+th{background:var(--bar)}
+.tree{background:var(--code);padding:1rem;border-radius:6px;
+font:.88em ui-monospace,monospace;white-space:pre;max-height:30vh;overflow:auto}
+.api-entry{border:1px solid var(--bar);border-radius:8px;
+padding:1rem 1.2rem;margin:1rem 0;background:var(--card)}
+.search-box{max-width:640px;margin:1.5rem auto}
+.search-input{position:relative}
+.search-input input{width:100%;display:block;padding:.7rem 1rem .7rem 3.3rem;
+background:var(--search);border:1px solid var(--bar);border-radius:8px;
+color:var(--tx);font-size:1rem;outline:none}
+.search-input input:focus{border-color:var(--hl)}
+.search-input .search-ico{position:absolute;left:.7rem;top:50%;
+transform:translateY(-50%);color:var(--mut);font-size:.85em;
+pointer-events:none;white-space:nowrap}
+.search-results{color:var(--mut);font-size:.85rem;margin-top:.4rem}
+/* icon & results handled above */
+.hidden{display:none}
+.lang-dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;
+margin-right:.4rem;vertical-align:middle}
+.change-banner{background:var(--card);border:1px solid var(--bar);
+border-radius:8px;padding:1rem 1.2rem;margin:1.2rem auto;max-width:760px}
+.change-list{list-style:none;padding:0}
+.change{display:flex;align-items:center;gap:.5rem;padding:.5rem .6rem;background:var(--card);
+border:1px solid var(--bar);border-radius:8px;margin:.4rem 0;font-size:.95em;flex-wrap:wrap}
+.change-icon{min-width:1ch}
+.change-kind{font-weight:700;min-width:11ch}
+.change-path{color:var(--mut);font:.8em ui-monospace,monospace}
+.change-symbol{color:var(--tx);font-weight:600}
+.change-detail{color:var(--mut);font-size:.9em}
+.change-group{font-weight:700;margin:.4rem 0}
+.change-group b{color:var(--hl)}.vrow{border:1px solid var(--bar);border-radius:8px;background:var(--card);padding:.6rem .8rem;margin:.4rem 0}.vrow-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}.vrow-delta{color:var(--mut);font-size:.85em;margin-top:.2rem}.v-badge{display:inline-block;padding:.1rem .5rem;border-radius:999px;font-size:.75em;font-weight:700}.v-link{color:var(--hl);font-size:.85em;text-decoration:none}.v-link:hover{color:#fbbf24}
+.diff{margin-top:.35rem}
+.diff-row{font:.85em ui-monospace,monospace;padding:.2rem .5rem;border-radius:6px;
+overflow-x:auto;max-width:100%}
+.diff-row.before{background:var(--diff-before-bg);color:var(--diff-before-tx)}
+.diff-row.after{background:var(--diff-after-bg);color:var(--diff-after-tx)}
+/* Source blocks */
+.src-details{border:1px solid var(--bar);border-radius:8px;background:var(--card)}
+.src-details summary{padding:.4rem .8rem;font-size:.95em}
+.src{margin:0;max-height:40vh;overflow:auto;background:var(--code);color:var(--src-tx)}
+.src-index{border:1px solid var(--bar);border-radius:8px;background:var(--card);
+ margin:.4rem 0;max-width:100%}
+.src-index summary{padding:.4rem .8rem;font-size:.95em;cursor:pointer;
+ font-weight:600;color:var(--hl);user-select:none}
+.src-fs-btn{background:var(--bar);color:var(--hl);border:1px solid var(--bar);border-radius:6px;padding:0 .4rem;font-size:.8em;cursor:pointer;margin-left:.5rem}
+.src-fs-btn:hover{background:var(--hl);color:#111}
+.src-fs-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1000;display:flex;padding:1rem}
+.src-fs-inner{position:relative;width:100%;height:100%;background:var(--card);border:1px solid var(--bar);border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
+.src-fs-bar{display:flex;justify-content:space-between;align-items:center;padding:.4rem .8rem;border-bottom:1px solid var(--bar)}
+.src-fs-close{cursor:pointer;background:var(--bar);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.2rem .7rem;font-size:.9em}
+.src-fs-close:hover{background:var(--hl);color:#111}
+ .src-fs{flex:1;overflow:auto;background:var(--code);color:var(--src-tx);margin:0;padding:.6rem;font:.9em ui-monospace,Menlo,monospace}
+ footer{text-align:center;color:var(--mut);font-size:.72rem;padding:1.4rem 0 1.6rem;letter-spacing:.04em}
+ footer b{color:var(--hl);font-weight:700}
+</style></head><body><nav><a href="../index.html">← Index</a><a href="../api.html">API</a><a href="../readme.html">README</a><a href="../changes.html">Changes</a><a href="../versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser</h1><p>news_parser.py</p><p class="doc">news_parser.py — robust parser/normalizer for news project.
+
+Handles:
+- README.md, README_TECH.md, README_SPORT.md, any README_*.md
+- DETAIL dirs: TECH/, SPORT/, DEFAULT/, PRIVATE/, root *.md files
+- Separation bug: -- (2 dashes) vs --- (3 dashes), plus spacing variations
+- Header normalization: # -&gt; ## (old entries used single #)
+- Extracts: date, title, emoji, tags, body, key_insight, links</p></header><section><div class="section-label">Types (1)</div><div class="api-entry" id="class-NewsEntry"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON class: NewsEntry</h3><p class="doc">Serialize back to normalized markdown block (no trailing separator).</p><table><tr><th>Method</th><th>Docstring</th></tr><tr><td><code>repl((m))</code></td><td>Parse markdown content into NewsEntry list. Handles normalized + legacy.</td></tr><tr><td><code>dt_key((e))</code></td><td>—</td></tr></table><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">class NewsEntry:
+    raw_header: str
+    header_level: str  # &quot;#&quot; or &quot;##&quot;
+    date_str: str      # e.g. &quot;October 29, 2026&quot; or &quot;Oktober 1 or 2 (not sure), 2026&quot;
+    title: str
+    emoji: str = &quot;&quot;
+    tags: str = &quot;&quot;     # raw tag line content
+    body: str = &quot;&quot;
+    key_insight: str = &quot;&quot;
+    links: List[Tuple[str, str]] = field(default_factory=list)  # (text, href)
+    source_file: str = &quot;&quot;
+    category: str = &quot;&quot;  # derived: main, tech, sport, etc.
+    start_line: int = 0
+    end_line: int = 0
+    raw_block: str = &quot;&quot;
+
+    @property
+    def normalized_header(self) -&gt; str:
+        # Always normalize to ## + emoji if present
+        # Keep original date_str and title, but use ## and em dash
+        emoji_part = f&quot;{self.emoji} &quot; if self.emoji else &quot;&quot;
+        return f&quot;## {emoji_part}{self.date_str} — {self.title}&quot;
+
+    @property
+    def has_detail_file(self) -&gt; bool:
+        return any(href.startswith(&quot;TECH/&quot;) or href.startswith(&quot;SPORT/&quot;) or href.startswith(&quot;DEFAULT/&quot;) or href.startswith(&quot;PRIVATE/&quot;) for _, href in self.links)
+
+    def to_markdown(self) -&gt; str:
+        &quot;&quot;&quot;Serialize back to normalized markdown block (no trailing separator).&quot;&quot;&quot;
+        parts = [self.normalized_header, &quot;&quot;]
+        if self.tags:
+            parts.append(f&quot;&gt; {self.tags}&quot;)
+            parts.append(&quot;&quot;)
+        if self.body:
+            parts.append(self.body.strip())
+            parts.append(&quot;&quot;)
+        if self.key_insight:
+            parts.append(f&quot;**Key insight:** {self.key_insight.strip()}&quot;)
+            parts.append(&quot;&quot;)
+        return &quot;\n&quot;.join(parts).strip()</pre></details></div></section><section><div class="section-label">Functions (2)</div><div class="api-entry" id="func-repl"><h3>repl</h3><p class="doc">Parse markdown content into NewsEntry list. Handles normalized + legacy.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def repl(m):
+        hashes = m.group(1)
+        date_part = m.group(2).strip()
+        title_part = m.group(3).strip()
+        # Heuristic: if date_part contains a year (e.g. 2026) it&#x27;s a news header
+        if re.search(r&#x27;\b\d{4}\b&#x27;, date_part):
+            # Normalize to ## and em dash
+            return f&quot;## {date_part} — {title_part}&quot;
+        else:
+            # Likely a decorative header like &quot;# 🌟 ═══&quot;, leave as is
+            return m.group(0)
+    return HEADER_RE.sub(repl, content)</pre></details></div>
+<div class="api-entry" id="func-dt_key"><h3>dt_key</h3><p class="doc">No docstring</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def dt_key(e):
+        d = parse_date(e.date_str)
+        return d or datetime.min
+    arch_entries_sorted = sorted(arch_entries, key=dt_key, reverse=True)
+
+    # Write archive file
+    if archive_path.exists():
+        # Preserve existing header: everything before first entry
+        orig_arch = archive_path.read_text(encoding=&quot;utf-8&quot;)
+        lines = orig_arch.splitlines()
+        first_h = None
+        for i, l in enumerate(lines):
+            if re.match(r&#x27;^#{1,2}\s+&#x27;, l) and re.search(r&#x27;\b\d{4}\b&#x27;, l):
+                first_h = i
+                break
+        header = &quot;\n&quot;.join(lines[:first_h]).strip() if first_h is not None else &quot;&quot;
+        # If file was an archive with our template, header already good; else use template
+        if not header or &quot;&lt;div align&quot; not in header:
+            dt0 = parse_date(arch_entries_sorted[0].date_str) or datetime.now()
+            header = archive_header_for_month(dt0.year, dt0.month).strip()
+        # Footer handling: detect existing footer div
+        footer = &quot;&quot;
+        if &quot;&lt;div align=\&quot;center\&quot;&gt;&quot; in orig_arch and &quot;Back to Current News&quot; in orig_arch:
+            last_div = orig_arch.rfind(&#x27;&lt;div align=&quot;center&quot;&gt;&#x27;)
+            footer_candidate = orig_arch[last_div:].strip()
+            if &quot;Back to Current News&quot; in footer_candidate:
+                # we&#x27;ll regenerate footer with new count/period
+                pass
+        # Build new archive
+        parts = [header.strip()] if header else []
+        for e in arch_entries_sorted:
+            parts.append(e.to_markdown())
+        # Generate new footer
+        dates = [parse_date(e.date_str) for e in arch_entries_sorted if parse_date(e.date_str)]
+        if dates:
+            dmin, dmax = min(dates), max(dates)
+            period_start = dmin.strftime(&quot;%B %d&quot;)
+            period_end = dmax.strftime(&quot;%B %d, %Y&quot;)
+            dtf = max(dates)
+            footer = archive_footer_for_month(dtf.year, dtf.month, len(arch_entries_sorted), period_start, period_end)
+        new_arch_content = &quot;\n\n---\n\n&quot;.join(parts) + (footer if footer else &quot;&quot;) + &quot;\n&quot;
+        new_arch_content = normalize_file_content(new_arch_content)
+        archive_path.write_text(new_arch_content, encoding=&quot;utf-8&quot;)
+    else:
+        # New file
+        dt0 = parse_date(arch_entries_sorted[0].date_str) or datetime.now()
+        header = archive_header_for_month(dt0.year, dt0.month).strip()
+        dates = [parse_date(e.date_str) for e in arch_entries_sorted if parse_date(e.date_str)]
+        footer = &quot;&quot;
+        if dates:
+            dmin, dmax = min(dates), max(dates)
+            footer = archive_footer_for_month(dmax.year, dmax.month, len(arch_entries_sorted), dmin.strftime(&quot;%B %d&quot;), dmax.strftime(&quot;%B %d, %Y&quot;))
+        parts = [header]
+        for e in arch_entries_sorted:
+            parts.append(e.to_markdown())
+        new_arch_content = &quot;\n\n---\n\n&quot;.join(parts) + footer + &quot;\n&quot;
+        new_arch_content = normalize_file_content(new_arch_content)
+        archive_path.write_text(new_arch_content, encoding=&quot;utf-8&quot;)
+
+    # Write source file without moved entries (keep header/footer)
+    # Reuse same header/footer logic as in editor&#x27;s _write_entries_back
+    lines = content.splitlines()
+    first_h = None
+    for i, l in enumerate(lines):
+        if re.match(r&#x27;^#{1,2}\s+&#x27;, l) and re.search(r&#x27;\b\d{4}\b&#x27;, l) and re.search(r&#x27;[—–\-]&#x27;, l):
+            first_h = i
+            break
+    header_src = &quot;\n&quot;.join(lines[:first_h]).strip() if first_h is not None else &quot;&quot;
+    footer_src = &quot;&quot;
+    if &quot;&lt;div align=\&quot;center\&quot;&gt;&quot; in content and content.rstrip().endswith(&quot;&lt;/div&gt;&quot;):
+        last_div = content.rfind(&#x27;&lt;div align=&quot;center&quot;&gt;&#x27;)
+        if last_div != -1:
+            cand = content[last_div:].strip()
+            if &quot;Back to Current News&quot; not in cand and &quot;Back to Main News&quot; not in cand:
+                footer_src = &quot;&quot;
+            else:
+                # Keep only if it&#x27;s after last entry; for main README we normally don&#x27;t have footer
+                if first_h is not None and last_div &gt; content.find(lines[first_h]):
+                    footer_src = &quot;\n\n&quot; + cand
+    parts_src = [header_src.strip()] if header_src else []
+    for e in remaining:
+        parts_src.append(e.to_markdown())
+    new_src = &quot;\n\n---\n\n&quot;.join(parts_src) + (footer_src if footer_src else &quot;&quot;) + &quot;\n&quot;
+    new_src = normalize_file_content(new_src)
+    source_path.write_text(new_src, encoding=&quot;utf-8&quot;)
+
+    if update_index:
+        update_archive_index(source_path.parent)
+
+    return {&quot;moved&quot;: len(moved), &quot;source_remaining&quot;: len(remaining), &quot;archive_total&quot;: len(arch_entries_sorted), &quot;archive_path&quot;: archive_path}
+
+# CLI for testing / migration
+if __name__ == &quot;__main__&quot;:
+    import argparse
+    ap = argparse.ArgumentParser(description=&quot;News parser / normalizer&quot;)
+    ap.add_argument(&quot;--fix&quot;, action=&quot;store_true&quot;, help=&quot;Fix separators and headers in place&quot;)
+    ap.add_argument(&quot;--check&quot;, action=&quot;store_true&quot;, help=&quot;Check and report issues&quot;)
+    ap.add_argument(&quot;--stats&quot;, action=&quot;store_true&quot;, help=&quot;Show stats for all categories&quot;)
+    ap.add_argument(&quot;files&quot;, nargs=&quot;*&quot;, help=&quot;Files to process (default: README.md README_TECH.md)&quot;)
+    args = ap.parse_args()
+
+    targets = args.files if args.files else [&quot;README.md&quot;, &quot;README_TECH.md&quot;]
+    if args.stats:
+        data = parse_all(Path(&quot;.&quot;))
+        for cat, v in data.items():
+            if &quot;entries&quot; in v:
+                print(f&quot;{cat}: {len(v[&#x27;entries&#x27;])} entries from {v[&#x27;info&#x27;][&#x27;path&#x27;]}&quot;)
+            elif &quot;files&quot; in v:
+                print(f&quot;{cat}: {len(v[&#x27;files&#x27;])} detail files in {v[&#x27;info&#x27;][&#x27;path&#x27;]}&quot;)
+
+    if args.check:
+        for fn in targets:
+            if not Path(fn).exists():
+                print(f&quot;skip {fn} (not found)&quot;)
+                continue
+            content = Path(fn).read_text(encoding=&quot;utf-8&quot;)
+            bad_seps = len(re.findall(r&#x27;^\s*-{2}\s*$&#x27;, content, re.MULTILINE))  # exactly --
+            total_seps = len(re.findall(r&#x27;^\s*-{2,}\s*$&#x27;, content, re.MULTILINE))
+            headers1 = len(re.findall(r&#x27;^# [^#]&#x27;, content, re.MULTILINE))
+            headers2 = len(re.findall(r&#x27;^## &#x27;, content, re.MULTILINE))
+            print(f&quot;{fn}: separators={total_seps} (bad --={bad_seps}), #={headers1} ##={headers2}&quot;)
+            entries = parse_entries(content, source_file=fn)
+            print(f&quot;  parsed {len(entries)} entries&quot;)
+
+    if args.fix:
+        for fn in targets:
+            if not Path(fn).exists():
+                continue
+            content = Path(fn).read_text(encoding=&quot;utf-8&quot;)
+            fixed = normalize_file_content(content)
+            if fixed != content:
+                Path(fn).write_text(fixed, encoding=&quot;utf-8&quot;)
+                print(f&quot;fixed {fn}&quot;)
+            else:
+                print(f&quot;no changes {fn}&quot;)</pre></details></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-09 06:57:37</footer><script>
+(function(){
+  var KEY='kosgendoc-theme';
+  var THEMES=['dark','light','contrast'];
+  function curTheme(){return document.documentElement.getAttribute('data-theme');}
+  function apply(t){
+    t=THEMES.indexOf(t)>-1?t:null;
+    if(t){document.documentElement.setAttribute('data-theme',t);
+      try{localStorage.setItem(KEY,t);}catch(e){}}
+    else{document.documentElement.removeAttribute('data-theme');
+      try{localStorage.removeItem(KEY);}catch(e){}}
+  }
+  var saved=null;
+  try{saved=localStorage.getItem(KEY);}catch(e){}
+  if(!saved){
+    var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+    saved=dark?'dark':'light';
+  }
+  apply(saved);
+  var sel=document.querySelector('#theme-select');
+  if(sel){
+    sel.value=THEMES.indexOf(curTheme())>-1?curTheme():'light';
+    sel.addEventListener('change',function(){apply(sel.value);});
+  }
+})();
+
+(function(){
+  function openFullscreen(pre){
+    if(!pre)return;
+    var code=pre.innerHTML;
+    var overlay=document.createElement('div');
+    overlay.className='src-fs-overlay';
+    overlay.innerHTML=
+      '<div class="src-fs-inner">'
+      +'<div class="src-fs-bar"><span>Source</span>'
+      +'<button type="button" class="src-fs-close" title="Close">&#x2715;</button>'
+      +'</div>'
+      +'<pre class="src-fs">'+code+'</pre>'
+      +'</div>';
+    document.body.appendChild(overlay);
+    overlay.querySelector('.src-fs-close').addEventListener('click',function(){overlay.remove();});
+    overlay.addEventListener('click',function(e){if(e.target===overlay){overlay.remove();}});
+    document.addEventListener('keydown',function(k){if(k.key==='Escape'){overlay.remove();}}, {once:true});
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.src-fs-btn');
+    if(btn){
+      e.preventDefault();
+      e.stopPropagation();
+      var dl=btn.closest('details');
+      var pre=dl?dl.querySelector('pre.src'):null;
+      openFullscreen(pre);
+    }
+  });
+})();
+</script></body></html>
