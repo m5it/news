@@ -35,6 +35,8 @@
 
 Hupy model learned our stuff
 
+<a href="https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3">https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3</a>
+
 <img src="pic/gemma3-12b-aiia-v3.jpg">
 
 ---
