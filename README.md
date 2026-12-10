@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 10, 2026 — Now model know little more about us
+
+Hupy model learned our stuff
+
+<img src="pic/gemma3-12b-aiia-v3.jpg">
+
+---
+
 ## 📰 December 10, 2026 — Going to put some of my time into
 
 > 🔒 **Security** | 📱 **Mobile** | 🗣️ **Directo**

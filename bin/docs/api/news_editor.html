@@ -5,9 +5,6 @@
 [data-theme="light"]{--bg:#f9fafb;--card:#ffffff;--bar:#e5e7eb;--tx:#111827;
 --mut:#6b7280;--hl:#b45309;--code:#f3f4f6;--search:#f3f4f6;--add:#15803d;--rem:#b91c1c;--upd:#92400e;
 --src-tx:#374151;--diff-before-bg:#fee2e2;--diff-before-tx:#b91c1c;--diff-after-bg:#dcfce7;--diff-after-tx:#15803d}
-[data-theme="contrast"]{--bg:#000000;--card:#111111;--bar:#555555;--tx:#ffffff;
---mut:#cccccc;--hl:#ffd60a;--code:#000000;--search:#000000;--add:#39ff14;--rem:#ff3b30;--upd:#ffe600;
---src-tx:#ffffff;--diff-before-bg:#4a0a0a;--diff-before-tx:#ff9d8f;--diff-after-bg:#0a4a1a;--diff-after-tx:#7cf1a8}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font:16px/1.6 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx)}
 .wrap{max-width:960px;margin:0 auto;padding:0 1.5rem 4rem}
@@ -15,6 +12,7 @@ nav{position:sticky;top:0;background:var(--card);padding:.6rem 1.5rem;
 display:flex;gap:1.2rem;z-index:10;border-bottom:1px solid var(--bar)}
 nav a{color:var(--mut);text-decoration:none;font-weight:600}
 nav a:hover{color:var(--hl)}
+nav a.nav-home{color:var(--hl);font-weight:700}
 header{text-align:center;padding:2rem 0 1.5rem}
 header h1{font-size:2.4rem;color:var(--hl)}
 header p{color:var(--mut);margin-top:.4rem}
@@ -88,7 +86,7 @@ overflow-x:auto;max-width:100%}
  .src-fs{flex:1;overflow:auto;background:var(--code);color:var(--src-tx);margin:0;padding:.6rem;font:.9em ui-monospace,Menlo,monospace}
  footer{text-align:center;color:var(--mut);font-size:.72rem;padding:1.4rem 0 1.6rem;letter-spacing:.04em}
  footer b{color:var(--hl);font-weight:700}
-</style></head><body><nav><a href="../index.html">← Index</a><a href="../api.html">API</a><a href="../readme.html">README</a><a href="../changes.html">Changes</a><a href="../versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor</h1><p>news_editor.py</p><p class="doc">news_editor.py — PyQt5 lightweight editor for news repo
+#back-to-top{position:fixed;right:1.2rem;bottom:1.2rem;z-index:1000;width:42px;height:42px;border-radius:50%;border:1px solid var(--bar);background:var(--card);color:var(--tx);font-size:1.1em;line-height:0;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,.25);opacity:0;transform:translateY(20px);transition:opacity .25s,transform .25s;pointer-events:none}#back-to-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}#back-to-top:hover{color:var(--hl);border-color:var(--hl)}</style></head><body><nav><a href="/" class="nav-home">Home</a><a href="../index.html">← Index</a><a href="../api.html">API</a><a href="../readme.html">README</a><a href="../changes.html">Changes</a><a href="../versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_editor</h1><p>news_editor.py</p><p class="doc">news_editor.py — PyQt5 lightweight editor for news repo
 - Left: TreeView (categories + entries + detail files) — all dirs are tags
 - Right: Top = AI chat (left history / right input), Bottom = Preview + Edit Form
 - Ollama local support with multiple servers (192.168.1.1, 192.168.0.1, localhost)
@@ -1926,7 +1924,7 @@ Options:
         self.update_preview()
 
 
-__version__ = &quot;1.0.0&quot;</pre></details></div></section><section><div class="section-label">Functions (41)</div><div class="api-entry" id="func-__init__"><h3>__init__</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def __init__(self):
+__version__ = &quot;1.0.0&quot;</pre></details></div></section><section><div class="section-label">Functions (41)</div><div class="api-entry" id="func-__init__"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON __init__</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def __init__(self):
         super().__init__()
         self.cfg = load_config()
         self.root = Path(&quot;.&quot;).resolve()
@@ -3253,7 +3251,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div></section><section><div cla
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-showEvent"><h3>showEvent</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def showEvent(self, event):
+<div class="api-entry" id="func-showEvent"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON showEvent</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def showEvent(self, event):
         super().showEvent(event)
         # Apply splitter sizes once widgets are laid out
         if hasattr(self, &#x27;_pending_splitters&#x27;) and self._pending_splitters:
@@ -4305,7 +4303,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-closeEvent"><h3>closeEvent</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def closeEvent(self, event):
+<div class="api-entry" id="func-closeEvent"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON closeEvent</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def closeEvent(self, event):
         # Save window geometry + splitter sizes to ~/.config/gitnewsadmin/config.json
         try:
             cfg = load_config()
@@ -5338,7 +5336,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-_select_entry_in_tree"><h3>_select_entry_in_tree</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _select_entry_in_tree(self, path: Path, index: int | None):
+<div class="api-entry" id="func-_select_entry_in_tree"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON _select_entry_in_tree</h3><p class="doc">After save, re-select the saved entry in tree.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _select_entry_in_tree(self, path: Path, index: int | None):
         &quot;&quot;&quot;After save, re-select the saved entry in tree.&quot;&quot;&quot;
         if path is None or index is None:
             return
@@ -6347,7 +6345,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-rebuild_tree"><h3>rebuild_tree</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def rebuild_tree(self):
+<div class="api-entry" id="func-rebuild_tree"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON rebuild_tree</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def rebuild_tree(self):
         self.tree_model.clear()
         self.tree_model.setHorizontalHeaderLabels([&quot;News&quot;])
         root = Path(&quot;.&quot;).resolve()
@@ -7340,7 +7338,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-toggle_news_list"><h3>toggle_news_list</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def toggle_news_list(self):
+<div class="api-entry" id="func-toggle_news_list"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON toggle_news_list</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def toggle_news_list(self):
         if self.btn_toggle_news.isChecked():
             self.tree.collapseAll()
             self.btn_toggle_news.setText(&quot;🔼 Expand&quot;)
@@ -8285,7 +8283,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-_is_dirty"><h3>_is_dirty</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _is_dirty(self):
+<div class="api-entry" id="func-_is_dirty"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON _is_dirty</h3><p class="doc">Check if editor has unsaved changes vs current loaded entry</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _is_dirty(self):
         &quot;&quot;&quot;Check if editor has unsaved changes vs current loaded entry&quot;&quot;&quot;
         if self.current_entry:
             return (self.ed_date.text().strip() != self.current_entry.date_str or
@@ -9222,7 +9220,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_tree_clicked"><h3>on_tree_clicked</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def on_tree_clicked(self, idx: QModelIndex):
+<div class="api-entry" id="func-on_tree_clicked"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_tree_clicked</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def on_tree_clicked(self, idx: QModelIndex):
         # Only left-click should load into editor — right-click uses context menu without overwriting
         # Check for unsaved changes before overwriting draft
         if self._is_dirty():
@@ -10140,7 +10138,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_tree_context"><h3>on_tree_context</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def on_tree_context(self, pos):
+<div class="api-entry" id="func-on_tree_context"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_tree_context</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def on_tree_context(self, pos):
         idx = self.tree.indexAt(pos)
         if not idx.isValid():
             return
@@ -10986,7 +10984,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-set_as_ai_example"><h3>set_as_ai_example</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def set_as_ai_example(self, entry_or_path):
+<div class="api-entry" id="func-set_as_ai_example"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON set_as_ai_example</h3><p class="doc">Right-click → Set as AI example: saves to config without overwriting editor draft</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def set_as_ai_example(self, entry_or_path):
         &quot;&quot;&quot;Right-click → Set as AI example: saves to config without overwriting editor draft&quot;&quot;&quot;
         try:
             if isinstance(entry_or_path, Path):
@@ -11807,7 +11805,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-new_category"><h3>new_category</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_category(self):
+<div class="api-entry" id="func-new_category"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON new_category</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_category(self):
         name, ok = QInputDialog.getText(self, &quot;New Category&quot;, &quot;Directory name (e.g. MEMO):&quot;)
         if not ok or not name: return
         name = name.strip().replace(&quot; &quot;, &quot;_&quot;).upper()
@@ -12606,7 +12604,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-new_file"><h3>new_file</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_file(self):
+<div class="api-entry" id="func-new_file"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON new_file</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_file(self):
         # determine target dir: selected dir or dir of selected file or DEFAULT
         target = Path(&quot;.&quot;)
         idx = self.tree.currentIndex()
@@ -13394,7 +13392,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-delete_selected"><h3>delete_selected</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def delete_selected(self):
+<div class="api-entry" id="func-delete_selected"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON delete_selected</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def delete_selected(self):
         # Handle multi-select entry deletion as well as detail/dir
         idxs = self.tree.selectionModel().selectedIndexes()
         if not idxs:
@@ -14152,7 +14150,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-rename_selected"><h3>rename_selected</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def rename_selected(self, item, data):
+<div class="api-entry" id="func-rename_selected"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON rename_selected</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def rename_selected(self, item, data):
         if data[&quot;kind&quot;] == &quot;detail&quot;:
             old = Path(data[&quot;path&quot;])
             new, ok = QInputDialog.getText(self, &quot;Rename&quot;, &quot;New filename:&quot;, text=old.name)
@@ -14846,7 +14844,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-new_entry_in_current"><h3>new_entry_in_current</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_entry_in_current(self):
+<div class="api-entry" id="func-new_entry_in_current"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON new_entry_in_current</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def new_entry_in_current(self):
         # Determine target README
         target = self.current_path
         if target is None or target.is_dir():
@@ -15529,7 +15527,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-_update_mode_label"><h3>_update_mode_label</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _update_mode_label(self):
+<div class="api-entry" id="func-_update_mode_label"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON _update_mode_label</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _update_mode_label(self):
         if self.current_entry is None and self.current_entry_index is None:
             if self.current_detail_path:
                 self.mode_label.setText(f&quot;📄 &lt;b&gt;Detail file:&lt;/b&gt; {self.current_path.name} — Save will overwrite file&quot;)
@@ -16182,7 +16180,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-delete_entry"><h3>delete_entry</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def delete_entry(self):
+<div class="api-entry" id="func-delete_entry"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON delete_entry</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def delete_entry(self):
         if self.current_entry is None or self.current_path is None:
             QMessageBox.warning(self, &quot;No entry&quot;, &quot;Select an entry from tree first&quot;); return
         if QMessageBox.question(self, &quot;Delete entry&quot;, f&quot;Remove &#x27;{self.current_entry.title}&#x27; from {self.current_path.name}?&quot;) != QMessageBox.Yes:
@@ -16817,7 +16815,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-fix_separators"><h3>fix_separators</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def fix_separators(self):
+<div class="api-entry" id="func-fix_separators"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON fix_separators</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def fix_separators(self):
         for fn in Path(&quot;.&quot;).glob(&quot;README*.md&quot;):
             content = fn.read_text(encoding=&quot;utf-8&quot;)
             fixed = news_parser.normalize_file_content(content)
@@ -17437,7 +17435,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-archive_dialog"><h3>archive_dialog</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def archive_dialog(self):
+<div class="api-entry" id="func-archive_dialog"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON archive_dialog</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def archive_dialog(self):
         # Determine source file: current readme or README.md
         src = self.current_path
         if src is None or src.is_dir() or src.suffix != &quot;.md&quot;:
@@ -18048,7 +18046,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-_write_entries_back"><h3>_write_entries_back</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _write_entries_back(self, path: Path, entries, original_content: str):
+<div class="api-entry" id="func-_write_entries_back"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON _write_entries_back</h3><p class="doc">Rewrite README file preserving header/footer around entries.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def _write_entries_back(self, path: Path, entries, original_content: str):
         &quot;&quot;&quot;Rewrite README file preserving header/footer around entries.&quot;&quot;&quot;
         # Header is everything before first detected header
         lines = original_content.splitlines()
@@ -18516,7 +18514,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-create_new_entry"><h3>create_new_entry</h3><p class="doc">Explicit create — never overwrites, always inserts new</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def create_new_entry(self):
+<div class="api-entry" id="func-create_new_entry"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON create_new_entry</h3><p class="doc">Explicit create — never overwrites, always inserts new</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def create_new_entry(self):
         &quot;&quot;&quot;Explicit create — never overwrites, always inserts new&quot;&quot;&quot;
         if self.current_detail_path is not None:
             QMessageBox.warning(self, &quot;Detail file&quot;, &quot;Use Save for detail files, Create is for README news&quot;); return
@@ -18940,7 +18938,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-update_selected_entry"><h3>update_selected_entry</h3><p class="doc">Explicit update — only if entry selected, never creates</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def update_selected_entry(self):
+<div class="api-entry" id="func-update_selected_entry"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON update_selected_entry</h3><p class="doc">Explicit update — only if entry selected, never creates</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def update_selected_entry(self):
         &quot;&quot;&quot;Explicit update — only if entry selected, never creates&quot;&quot;&quot;
         if self.current_entry is None or self.current_entry_index is None:
             QMessageBox.warning(self, &quot;No selection&quot;, &quot;Select an entry in tree to update. For new, use Create New.&quot;); return
@@ -19328,7 +19326,7 @@ __version__ = &quot;1.0.0&quot;</pre></details></div>
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-save_current"><h3>save_current</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-save_current"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON save_current</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -19691,7 +19689,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-repl"><h3>repl</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-repl"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON repl</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -19955,7 +19953,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-repl"><h3>repl</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-repl"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON repl</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -20202,7 +20200,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-update_preview"><h3>update_preview</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-update_preview"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON update_preview</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -20434,7 +20432,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-refresh_server_combo"><h3>refresh_server_combo</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-refresh_server_combo"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON refresh_server_combo</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -20607,7 +20605,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_server_changed"><h3>on_server_changed</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-on_server_changed"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_server_changed</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -20769,7 +20767,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_model_changed"><h3>on_model_changed</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-on_model_changed"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_model_changed</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -20924,7 +20922,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-edit_ai_settings"><h3>edit_ai_settings</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-edit_ai_settings"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON edit_ai_settings</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21075,7 +21073,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-manage_servers"><h3>manage_servers</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-manage_servers"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON manage_servers</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21217,7 +21215,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-test_connection"><h3>test_connection</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-test_connection"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON test_connection</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21353,7 +21351,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-refresh_models"><h3>refresh_models</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-refresh_models"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON refresh_models</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21480,7 +21478,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-_on_models"><h3>_on_models</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-_on_models"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON _on_models</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21599,7 +21597,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-send_ai"><h3>send_ai</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-send_ai"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON send_ai</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21691,7 +21689,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_ai_chunk"><h3>on_ai_chunk</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-on_ai_chunk"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_ai_chunk</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21749,7 +21747,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_ai_done"><h3>on_ai_done</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-on_ai_done"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_ai_done</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21797,7 +21795,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-on_ai_error"><h3>on_ai_error</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-on_ai_error"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON on_ai_error</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21839,7 +21837,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-apply_ai_to_fields"><h3>apply_ai_to_fields</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-apply_ai_to_fields"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON apply_ai_to_fields</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21875,7 +21873,7 @@ Options:
 
 
 __version__ = &quot;1.0.0&quot;</pre></details></div>
-<div class="api-entry" id="func-print_help"><h3>print_help</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
+<div class="api-entry" id="func-print_help"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON print_help</h3><p class="doc">news_editor v{__version__} — Git News Admin (PyQt5 + Ollama)
 Usage:
   python news_editor.py [options]
 
@@ -21900,7 +21898,7 @@ Options:
   --server URL        Override Ollama server (e.g. http://192.168.0.69:11434)
   --model NAME        Override model (e.g. ministral-3:latest)
 &quot;&quot;&quot;)</pre></details></div>
-<div class="api-entry" id="func-main"><h3>main</h3><p class="doc">No docstring</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def main():
+<div class="api-entry" id="func-main"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON main</h3><p class="doc">No docstring</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def main():
     # handle --version / --help before QApplication (no GUI needed)
     if &quot;--version&quot; in sys.argv:
         print(f&quot;news_editor v{__version__}&quot;)
@@ -21965,7 +21963,7 @@ Options:
     sys.exit(app.exec_())
 
 if __name__ == &quot;__main__&quot;:
-    main()</pre></details></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-10 00:38:50</footer><script>
+    main()</pre></details></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-10 12:28:58</footer><button id="back-to-top" title="Back to top">&#8657;</button><script>
 (function(){
   var KEY='kosgendoc-theme';
   var THEMES=['dark','light','contrast'];
@@ -22020,4 +22018,4 @@ if __name__ == &quot;__main__&quot;:
     }
   });
 })();
-</script></body></html>
+(function(){var b=document.getElementById("back-to-top");if(!b){return;}var vis=false;function up(){var s=window.scrollY||document.documentElement.scrollTop;var v=s>1000;if(v!==vis){vis=v;b.classList.toggle("visible",v);}}window.addEventListener("scroll",up,{passive:true});up();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script></body></html>

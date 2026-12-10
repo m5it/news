@@ -5,9 +5,6 @@
 [data-theme="light"]{--bg:#f9fafb;--card:#ffffff;--bar:#e5e7eb;--tx:#111827;
 --mut:#6b7280;--hl:#b45309;--code:#f3f4f6;--search:#f3f4f6;--add:#15803d;--rem:#b91c1c;--upd:#92400e;
 --src-tx:#374151;--diff-before-bg:#fee2e2;--diff-before-tx:#b91c1c;--diff-after-bg:#dcfce7;--diff-after-tx:#15803d}
-[data-theme="contrast"]{--bg:#000000;--card:#111111;--bar:#555555;--tx:#ffffff;
---mut:#cccccc;--hl:#ffd60a;--code:#000000;--search:#000000;--add:#39ff14;--rem:#ff3b30;--upd:#ffe600;
---src-tx:#ffffff;--diff-before-bg:#4a0a0a;--diff-before-tx:#ff9d8f;--diff-after-bg:#0a4a1a;--diff-after-tx:#7cf1a8}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font:16px/1.6 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx)}
 .wrap{max-width:960px;margin:0 auto;padding:0 1.5rem 4rem}
@@ -15,6 +12,7 @@ nav{position:sticky;top:0;background:var(--card);padding:.6rem 1.5rem;
 display:flex;gap:1.2rem;z-index:10;border-bottom:1px solid var(--bar)}
 nav a{color:var(--mut);text-decoration:none;font-weight:600}
 nav a:hover{color:var(--hl)}
+nav a.nav-home{color:var(--hl);font-weight:700}
 header{text-align:center;padding:2rem 0 1.5rem}
 header h1{font-size:2.4rem;color:var(--hl)}
 header p{color:var(--mut);margin-top:.4rem}
@@ -88,7 +86,7 @@ overflow-x:auto;max-width:100%}
  .src-fs{flex:1;overflow:auto;background:var(--code);color:var(--src-tx);margin:0;padding:.6rem;font:.9em ui-monospace,Menlo,monospace}
  footer{text-align:center;color:var(--mut);font-size:.72rem;padding:1.4rem 0 1.6rem;letter-spacing:.04em}
  footer b{color:var(--hl);font-weight:700}
-</style></head><body><nav><a href="../index.html">← Index</a><a href="../api.html">API</a><a href="../readme.html">README</a><a href="../changes.html">Changes</a><a href="../versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser</h1><p>news_parser.py</p><p class="doc">news_parser.py — robust parser/normalizer for news project.
+#back-to-top{position:fixed;right:1.2rem;bottom:1.2rem;z-index:1000;width:42px;height:42px;border-radius:50%;border:1px solid var(--bar);background:var(--card);color:var(--tx);font-size:1.1em;line-height:0;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,.25);opacity:0;transform:translateY(20px);transition:opacity .25s,transform .25s;pointer-events:none}#back-to-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}#back-to-top:hover{color:var(--hl);border-color:var(--hl)}</style></head><body><nav><a href="/" class="nav-home">Home</a><a href="../index.html">← Index</a><a href="../api.html">API</a><a href="../readme.html">README</a><a href="../changes.html">Changes</a><a href="../versions.html">Versions</a><select id="theme-select" title="Theme" style="background:var(--card);color:var(--tx);border:1px solid var(--bar);border-radius:6px;padding:.25rem .4rem;font-size:.85em;margin-left:.4rem;"><option value="dark">Dark</option><option value="light">Light</option><option value="contrast">Contrast</option></select></nav><div class="wrap"><header><h1><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON news_parser</h1><p>news_parser.py</p><p class="doc">news_parser.py — robust parser/normalizer for news project.
 
 Handles:
 - README.md, README_TECH.md, README_SPORT.md, any README_*.md
@@ -134,7 +132,7 @@ Handles:
         if self.key_insight:
             parts.append(f&quot;**Key insight:** {self.key_insight.strip()}&quot;)
             parts.append(&quot;&quot;)
-        return &quot;\n&quot;.join(parts).strip()</pre></details></div></section><section><div class="section-label">Functions (2)</div><div class="api-entry" id="func-repl"><h3>repl</h3><p class="doc">Parse markdown content into NewsEntry list. Handles normalized + legacy.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def repl(m):
+        return &quot;\n&quot;.join(parts).strip()</pre></details></div></section><section><div class="section-label">Functions (2)</div><div class="api-entry" id="func-repl"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON repl</h3><p class="doc">Parse markdown content into NewsEntry list. Handles normalized + legacy.</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def repl(m):
         hashes = m.group(1)
         date_part = m.group(2).strip()
         title_part = m.group(3).strip()
@@ -146,7 +144,7 @@ Handles:
             # Likely a decorative header like &quot;# 🌟 ═══&quot;, leave as is
             return m.group(0)
     return HEADER_RE.sub(repl, content)</pre></details></div>
-<div class="api-entry" id="func-dt_key"><h3>dt_key</h3><p class="doc">No docstring</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def dt_key(e):
+<div class="api-entry" id="func-dt_key"><h3><span class="lang-dot" style="background:#e4e6eb"></span>PYTHON dt_key</h3><p class="doc">No docstring</p><details class="src-details" style="margin:.4rem 0"><summary style="cursor:pointer;font-weight:600;color:var(--hl);user-select:none;display:flex;align-items:center;justify-content:space-between">✂ Source <button type="button" class="src-fs-btn" title="View source fullscreen">♦</button></summary><pre class="src">def dt_key(e):
         d = parse_date(e.date_str)
         return d or datetime.min
     arch_entries_sorted = sorted(arch_entries, key=dt_key, reverse=True)
@@ -280,7 +278,7 @@ if __name__ == &quot;__main__&quot;:
                 Path(fn).write_text(fixed, encoding=&quot;utf-8&quot;)
                 print(f&quot;fixed {fn}&quot;)
             else:
-                print(f&quot;no changes {fn}&quot;)</pre></details></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-10 00:38:50</footer><script>
+                print(f&quot;no changes {fn}&quot;)</pre></details></div></section></div><footer>Generated by <b>kosgendoc v1.0.0</b> on 2026-12-10 12:28:58</footer><button id="back-to-top" title="Back to top">&#8657;</button><script>
 (function(){
   var KEY='kosgendoc-theme';
   var THEMES=['dark','light','contrast'];
@@ -335,4 +333,4 @@ if __name__ == &quot;__main__&quot;:
     }
   });
 })();
-</script></body></html>
+(function(){var b=document.getElementById("back-to-top");if(!b){return;}var vis=false;function up(){var s=window.scrollY||document.documentElement.scrollTop;var v=s>1000;if(v!==vis){vis=v;b.classList.toggle("visible",v);}}window.addEventListener("scroll",up,{passive:true});up();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script></body></html>
