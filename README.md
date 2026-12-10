@@ -31,6 +31,17 @@
 
 ---
 
+## 📰 December 10, 2026 — Going to put some of my time into
+
+> 🔒 **Security** | 📱 **Mobile** | 🗣️ **Directo**
+
+- into mobile security. There are some calls coming from Portugal that look strange — so I think computers are quite safe compared to this...
+- Noticing soon with news from the mobile side...
+
+**Key insight:** The security conversation keeps orbiting the desktop, but the real pressure is shifting to the phone in your pocket. A few odd calls from Portugal is the kind of small, unglamorous signal that says *the perimeter moved* — and the author is putting his hours where the next breach is actually coming from. Not a warning. Just a person walking toward where the work is.
+
+---
+
 ## 📰 diciembre 09, 2026 — Our Reflection
 
 Our Reflection of good people
