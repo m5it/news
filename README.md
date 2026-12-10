@@ -33,7 +33,7 @@
 
 ## 📰 diciembre 10, 2026 — Now model know little more about us
 
-Hupy model learned our stuff
+Hupy model learned our stuff, but bonsai-2:27b works better then aiia-radtui-v3 :x
 
 <a href="https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3">https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3</a>
 
