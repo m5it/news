@@ -31,6 +31,15 @@
 
 ---
 
+## 📰 diciembre 11, 2026 — what i think
+
+- Write here...: <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1</a>
+
+
+i think google or github is stealing code from others.. simple..
+
+---
+
 ## 📰 diciembre 11, 2026 — Problem before will wanish
 
 > 🤖 **AI** | 🔧 **Ollama** | 📐 **Training**
