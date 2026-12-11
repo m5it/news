@@ -35,6 +35,7 @@
 
 - Write here...: <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1</a>
 
+but solution for this is "xenco" !! :) i smile but is true
 
 i think google or github is stealing code from others.. simple..
 
