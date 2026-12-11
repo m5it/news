@@ -31,6 +31,17 @@
 
 ---
 
+## 📰 diciembre 11, 2026 — Problem before will wanish
+
+> 🤖 **AI** | 🔧 **Ollama** | 📐 **Training**
+
+- Let's hope the problem winishes…
+- The model was trained on short tasks (4K), not big ones (90K). No stop signal, so at the limit it repeats the last words to fill the gap. Bonsai saw long tasks, so it stops. Fix: train on long tasks + keep 90K memory.
+
+**Key insight:** A model that never saw a long task will never learn to stop. It's not a broken brain — it's a missing instinct. Give it the 90K context it was never trained on and the looping stops on its own. The fix isn't a patch or a prompt trick. It's a longer leash.
+
+---
+
 ## 📰 diciembre 11, 2026 — que pensais vosotros
 
 existe parazito de europa?
