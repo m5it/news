@@ -37,6 +37,10 @@ Hupy model learned our stuff, but bonsai-2:27b works better then aiia-radtui-v3 
 
 <a href="https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3">https://ollama.com/w4d4f4k/gemma3-12b-aiia-radtui-v3</a>
 
+Interesting as well: w4d4f4k/qwen3-30b-radtui-bonsai:Q3_K_M
+
+Specially quantization Q3_K_M !!!
+
 <img src="pic/gemma3-12b-aiia-v3.jpg">
 
 ---
