@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 12, 2026 — new model
+
+- new model by us, works better, trained on larger contexts.
+
+<a href="https://ollama.com/w4d4f4k/qwen3-30b-radtui-bonsai-v5">https://ollama.com/w4d4f4k/qwen3-30b-radtui-bonsai-v5</a>
+
+---
+
 ## 📰 diciembre 11, 2026 — what i think
 
 - Write here...: <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html?m=1</a>
