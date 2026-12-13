@@ -33,7 +33,7 @@
 
 ## 📰 diciembre 13, 2026 — something about past
 
-- I remember mother of my grandmother. She was always happy, drunk and singing..
+- I remember mother of my grandmother. She was always happy, drunk and singing.. (90+) when die
 
 ---
 
