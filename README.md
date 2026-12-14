@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 14, 2026 — What is this that give us will?
+
+- So i am asking my self what is this in our live that give us will to continue to have new ideas to work from morning to evening.. ? i have one idea but i am scared to write it down.. lol
+
+---
+
 ## 📰 diciembre 13, 2026 — something about past
 
 - I remember mother of my grandmother. She was always happy, drunk and singing.. (90+) when die
