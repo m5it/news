@@ -35,6 +35,7 @@
 
 - So i am asking my self what is this in our live that give us will to continue to have new ideas to work from morning to evening.. ? i have one idea but i am scared to write it down.. lol
 - Dinosaurio for sure is not... :D
+- Well if i think just a little most important is to do what you need to do.. so if we follow that rule then is quiet simple...
 
 ---
 
