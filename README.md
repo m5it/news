@@ -31,6 +31,13 @@
 
 ---
 
+## 📰 diciembre 21, 2026 — putomer
+
+- What is putomer?
+  looks like is an machine that calculate kilomethers or miles when you drive with car... it is serbian or croatian word.. "putomer" :D lol
+
+---
+
 ## 📰 diciembre 20, 2026 — This remind me on my mother, imagine this ;)
 
 Well, looks there exists books that go deeper then any imagination can go and truth is that is not just imagination but it is possible it was happening for real... :x
