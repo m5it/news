@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 22, 2026 — Carcosa y recojida
+
+- Veo que la gente le gusta la cosecha para sus bichitos, pero ninguno no sabe qué hacer para que crezca más que el año pasado… pues, que tires una vez por año un poco de jabón/guano/mierdecilla, y el año que viene vamos a tener mejor cosecha… es simple y funciona… y de esta manera hasta puedes ayudar a madre Tierra, que nos deja más regalos y más grandes…
+
+**Key insight:** A little compost a year — soap, guano, a bit of manure — is enough to make the soil give back more next season, and it's a small, honest way to thank the earth for its generosity.
+
+---
+
 ## 📰 diciembre 21, 2026 — putomer
 
 - What is putomer?
