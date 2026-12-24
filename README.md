@@ -31,6 +31,14 @@
 
 ---
 
+## 📰 diciembre 24, 2026 — morning walk
+
+<img src="pic/mc1.jpg"> <br>
+<img src="pic/mc2.jpg"> <br>
+<img src="pic/mc3.jpg"> <br>
+
+---
+
 ## 📰 diciembre 24, 2026 — japan and super hair style
 
 - Noticing that japan people (man) invented super hair style. that kind of style that is perfect for old people when you get without hair... if you look good old style hair of japan you notice they dont have hair around center but have on both sides and on top.. well this is perfect for old when you hair start felling out of your head.. it still looks good.. :D lol
