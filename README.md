@@ -33,7 +33,8 @@
 
 ## 📰 diciembre 24, 2026 — alienijenas
 
-please dont say anymore that aliens send informations to people... please.. ***
+- please dont say anymore that aliens send informations to people... please.. ***
+- Because we are super smart "bitchos" just with little time and seating we can make plans that enslave whole world...
 
 ---
 
