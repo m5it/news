@@ -33,7 +33,9 @@
 
 ## 📰 diciembre 24, 2026 — if we read antropic news
 
-well they say they required 48min to find kernel address to use exploit. this means you can notice this in logs 48 min... so if you use security tools you can block this bastards fast enogh... good luck
+well they say they required 48min to find kernel address to use exploit. this means you can notice this in logs 48 min... so if you use security tools you can block this bastards fast enogh... 
+probably is not so simple because is kernel level. :)
+good luck
 
 ---
 
