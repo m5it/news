@@ -33,7 +33,7 @@
 
 ## 📰 diciembre 24, 2026 — morning walk
 
-Feliz Navidad a mundo..*** besitos***
+Feliz Navidad / nochebuena a mundo..*** besitos***
 
 <img src="pic/mc1.jpg"> <br>
 <img src="pic/mc2.jpg"> <br>
