@@ -36,7 +36,7 @@
 well they say they required 48min to find kernel address to use exploit. this means you can notice this in logs 48 min... so if you use security tools you can block this bastards fast enogh... 
 probably is not so simple because is kernel level. :)
 To search for bugs is quite simple. you start with array of searches that squize from start and increase while looping... like this we can find fucking bugs and why we dont fix them? why we are adding new stuff to kernel? have heard even some people are making system that all stuff runs from kernel.. imagine this.. even more stupid... well.. where is logic???
-
+41000 lines of code? but why? omg... fuck 7.4... and you...
 good luck
 
 ---
