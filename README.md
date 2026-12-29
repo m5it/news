@@ -31,6 +31,13 @@
 
 ---
 
+## 📰 diciembre 29, 2026 — polished aiia
+
+i can tell you just that that AIIA works as planned...<br><br>
+<img src="polished-aiia.jpg">
+
+---
+
 ## 📰 diciembre 24, 2026 — alienijenas
 
 - please dont say anymore that aliens send informations to people... please.. ***
