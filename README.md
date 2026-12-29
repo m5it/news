@@ -33,7 +33,8 @@
 
 ## 📰 diciembre 29, 2026 — more to say
 
-i think cuba is not guilty nothing.. they are people from corn and nothing more..
+- I think cuba is not guilty nothing.. they are people from corn and nothing more..
+- And have noticed that RF signal exists and can be used for hacking i think...
 
 ---
 
