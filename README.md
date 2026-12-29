@@ -34,7 +34,7 @@
 ## 📰 diciembre 29, 2026 — polished aiia
 
 i can tell you just that that AIIA works as planned...<br><br>
-<img src="polished-aiia.jpg">
+<img src="pic/polished-aiia.jpg">
 
 ---
 
