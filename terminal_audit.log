@@ -1,0 +1,5 @@
+[2026-12-27 12:54:58] CMD: ls -la | SUCCESS: True | OUTPUT_LEN: 2095
+[2026-12-27 12:55:07] CMD: bash -c ls -la video-summarizer/ | SUCCESS: True | OUTPUT_LEN: 370
+[2026-12-27 12:59:45] CMD: bash -la video-summarizer/ | SUCCESS: True | OUTPUT_LEN: 63
+[2026-12-27 12:59:47] CMD: video-summarizer -la | SUCCESS: False | OUTPUT_LEN: 0
+[2026-12-27 12:59:48] CMD: ls -la | SUCCESS: True | OUTPUT_LEN: 1976

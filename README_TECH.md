@@ -17,6 +17,17 @@
 
 > 🔧 **General Principle:** *Understanding the tools we use daily transforms frustration into capability.*
 ------
+## 📰 diciembre 29, 2026 — cuba and usa
+
+- 🇨🇺 If I ask my best friend what he thinks, he'll say... I'll paste what he said at the end.
+- 📺 Well, what *I* see is that the Cuban guy on TV was totally a man from the **"campo,"** from the field. A worker — corn or something similar.
+- 🕊️ I don't think they're building weapons to attack the US or making any plans for this. I'm like **100% sure** of that.
+- 🇺🇸 But maybe **Trump** is the one making a move like this on purpose. That would make more sense to me.
+
+**Key insight:** When both sides claim the other is the aggressor, the question worth asking is: *who benefits from keeping the tension alive?* A field worker on TV doesn't look like a war planner. A guy pushing the narrative on a political platform — that's a different story.
+
+---
+
 ## 🚀 August 18, 2026 — Testing Qwen 3.8 27B: Fast and Promising
 
 > 🚀 **Model Testing** | 🧠 **Qwen 3.8** | 💻 **Programming**
@@ -562,6 +573,22 @@
 - 📖 **Full Guide:** [ai_agents_hacked_four_public_web_services.md](TECH/ai_agents_hacked_four_public_web_services.md) — Implications, what to watch, and why this matters.
 
 **Key insight:** AI is no longer just a defensive tool. The age of autonomous offensive AI agents against public infrastructure has begun.
+
+<div align="center">
+
+### 🌟 [Back to Main News →](README.md)
+
+*Tech notes capture solutions worth sharing.*
+
+</div>
+
+<div align="center">
+
+### 🌟 [Back to Main News →](README.md)
+
+*Tech notes capture solutions worth sharing.*
+
+</div>
 
 <div align="center">
 
