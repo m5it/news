@@ -14,3 +14,18 @@
 [2026-12-29 10:56:49] CMD: git log -n 1 --format=%H HEAD^ | SUCCESS: True | OUTPUT_LEN: 41
 [2026-12-29 10:56:53] CMD: git checkout a3ed8b6 -- README.md | SUCCESS: True | OUTPUT_LEN: 0
 [2026-12-29 10:56:55] CMD: ls -la README.md | SUCCESS: True | OUTPUT_LEN: 52
+[2026-12-30 12:59:29] CMD: bash nvidia-smi | SUCCESS: True | OUTPUT_LEN: 63
+[2026-12-30 14:32:32] CMD: pwd | SUCCESS: True | OUTPUT_LEN: 31
+[2026-12-30 14:34:49] CMD: ls tts-ollama | SUCCESS: True | OUTPUT_LEN: 29
+[2026-12-30 14:34:54] CMD: python3 tts-ollama/tts.py --help | SUCCESS: True | OUTPUT_LEN: 844
+[2026-12-30 14:40:02] CMD: python3 /tmp/explore.py | SUCCESS: True | OUTPUT_LEN: 2354
+[2026-12-30 14:42:39] CMD: python3 tts-ollama/fetch_docs.py | SUCCESS: True | OUTPUT_LEN: 4532
+[2026-12-30 14:42:52] CMD: python3 tts-ollama/fetch_speech.py | SUCCESS: True | OUTPUT_LEN: 6033
+[2026-12-30 14:42:59] CMD: python3 tts-ollama/fetch_md.py | SUCCESS: True | OUTPUT_LEN: 5586
+[2026-12-30 14:43:52] CMD: python3 tts-ollama/test_speech.py | SUCCESS: True | OUTPUT_LEN: 120
+[2026-12-30 14:45:48] CMD: python3 tts-ollama/tts.py hola mundo | SUCCESS: True | OUTPUT_LEN: 248
+[2026-12-30 14:45:56] CMD: python3 tts-ollama/verify.py | SUCCESS: True | OUTPUT_LEN: 178
+[2026-12-30 14:46:24] CMD: python3 tts-ollama/verify2.py | SUCCESS: True | OUTPUT_LEN: 163
+[2026-12-30 14:50:00] CMD: python3 tts-ollama/check_players.py | SUCCESS: True | OUTPUT_LEN: 106
+[2026-12-30 14:50:18] CMD: python3 tts-ollama/tts.py hola --play | SUCCESS: True | OUTPUT_LEN: 127
+[2026-12-30 14:51:24] CMD: python3 tts-ollama/tts.py hola --play | SUCCESS: True | OUTPUT_LEN: 139

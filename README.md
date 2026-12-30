@@ -31,6 +31,15 @@
 
 ---
 
+## 📰 diciembre 30, 2026 — AIIA vs OpenCode
+
+- Switching to AIIA from OpenCode with Ollama cloud models — you will **notice** a big change in credit usage. Like 300% less, and I mean that.
+- Not a small saving. A real, measurable difference that actually matters if you're running cloud models regularly.
+
+**Key insight:** AIIA gets the job done with a fraction of the credits. If you've been burning through your Ollama cloud budget on OpenCode, this comparison alone might be worth the switch.
+
+---
+
 ## 📰 diciembre 29, 2026 — more to say
 
 - I think cuba is not guilty nothing.. they are people from corn and nothing more..
