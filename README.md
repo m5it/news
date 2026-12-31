@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 31, 2026 — Tips And Tricks for Ollama & AIIA
+
+If you need tips or tricks for ollama and AIIA then msg me because more i write worser news i read... *** kisses...
+
+---
+
 ## 📰 diciembre 30, 2026 — AIIA vs OpenCode
 
 - Switching to AIIA from OpenCode with Ollama cloud models — you will **notice** a big change in credit usage. Like 300% less, and I mean that.
