@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 diciembre 31, 2026 — Extraterrestres frequency
+
+Today have learned what frequency use extraterrestres, i guess they run radio like AC-DC on that frequency.. well is 1420Mhz.. :)
+
+---
+
 ## 📰 diciembre 31, 2026 — Tips And Tricks for Ollama & AIIA
 
 If you need tips or tricks for ollama and AIIA then msg me because more i write worser news i read... *** kisses...
