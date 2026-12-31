@@ -33,7 +33,8 @@
 
 ## 📰 diciembre 31, 2026 — if happen
 
-if happen means admin have problems.. if happen soon will be fixed... so all is for security reasons.. if happen, happen but problem was your admin and your eggs that connects with brain... and news are sharing just "scare" so for me news are not useful a lot... better good words if necessary hard words but are mean to understand better... scare, no. this was my biggest mistake when i used scare to scare anyone.. now i know... they dont looks like...
+- If happen means admin have problems.. if happen soon will be fixed... so all is for security reasons.. if happen, happen but problem was your admin and your eggs that connects with brain... and news are sharing just "scare" so for me news are not useful a lot... better good words if necessary hard words but are mean to understand better... scare, no. this was my biggest mistake when i used scare to scare anyone.. now i know... they dont looks like...
+- Best solution is backup!
 
 ---
 
