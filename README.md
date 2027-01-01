@@ -40,6 +40,9 @@ OLLAMA_FLASH_ATTENTION=1   #
 OLLAMA_KV_CACHE_TYPE=q8_0 #
 OLLAMA_CONTEXT_LENGTH=98304
 
+# For AIIA important is to choose simple profile. profile that have defined only basic tools. (WriteFile, ReadFile, AppendFile, Terminal, ExecuteScript)
+
+AIIACoderRole should be fine. Or create your own or rewrite one profile and define your way of tools...
 
 # For AIIA useful user commands. commands that start with !
 
