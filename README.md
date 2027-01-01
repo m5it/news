@@ -39,12 +39,12 @@ everyone want money well i want it too! mafia de...
 
 ## 📰 enero 01, 2027 — AIIA & Ollama tips and tricks
 
-For OLLAMA Local Client useful environment variables:
-OLLAMA_VULKAN=1                    # useful for using together integrated + gpu
-OLLAMA_KEEP_ALIVE=-1             # keep model loaded inside of memory
-OLLAMA_FLASH_ATTENTION=1   #
-OLLAMA_KV_CACHE_TYPE=q8_0 #
-OLLAMA_CONTEXT_LENGTH=98304
+For OLLAMA Local Client useful environment variables:<br>
+OLLAMA_VULKAN=1                    # useful for using together integrated + gpu<br>
+OLLAMA_KEEP_ALIVE=-1             # keep model loaded inside of memory<br>
+OLLAMA_FLASH_ATTENTION=1   #<br>
+OLLAMA_KV_CACHE_TYPE=q8_0 #<br>
+OLLAMA_CONTEXT_LENGTH=98304<br>
 
 # For AIIA important is to choose simple profile. profile that have defined only basic tools. (WriteFile, ReadFile, AppendFile, Terminal, ExecuteScript)
 
