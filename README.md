@@ -31,6 +31,38 @@
 
 ---
 
+## 📰 enero 01, 2027 — AIIA & Ollama tips and tricks
+
+For OLLAMA Local Client useful environment variables:
+OLLAMA_VULKAN=1                    # useful for using together integrated + gpu
+OLLAMA_KEEP_ALIVE=-1             # keep model loaded inside of memory
+OLLAMA_FLASH_ATTENTION=1   #
+OLLAMA_KV_CACHE_TYPE=q8_0 #
+OLLAMA_CONTEXT_LENGTH=98304
+
+
+# For AIIA useful user commands. commands that start with !
+
+# configure context length to 98304 useful for 16Gb VRAM
+!LOADSET /path/to/aiia/sets/c98304.set
+
+# check chat history
+!PH    # display all chat history
+!PH 0 # display system prompt
+!PH 1 # display first request from user or some data..
+
+# remove chat history
+!RH 1 # remove chat history at row 1
+!RH 3 30 # remove chat history rows from 3 to 30
+
+# update chat history
+!UH 0     # update system prompt message if located at row 0
+
+# export history row
+!EH 10    # export chat history at row 10
+
+---
+
 ## 📰 diciembre 31, 2026 — Feliz anjo nuevo.. :)
 
 Feliz navidad.. no feliz nuevo ano conjo, piripi pi Feliz navidad piri pi pi.. feliz navidad piri pi pi pi pi ri pi.... *** besitos a todos *** :D
