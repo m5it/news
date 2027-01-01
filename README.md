@@ -62,6 +62,8 @@ everyone want money well i want it too! mafia de...
   - `!UH 0` — update system prompt message (if located at row 0)
   - `!EH 10` — export chat history at row 10
 
+Also to submit request use CTRL+X and then ENTER like this enter goes into new line without interupting anything...
+
 **Key insight:** Keep your stack lean. A simple profile, a few well-chosen Ollama variables, and a handful of `!`-commands to manage context and history — that's all you need to run local AI without fighting the machine.
 
 ---
