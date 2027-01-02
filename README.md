@@ -31,6 +31,12 @@
 
 ---
 
+## 📰 enero 02, 2027 — para cyber estafamamados
+
+recomendo libro o peli ROBIN HOOD conjo joder... :x
+
+---
+
 ## 📰 enero 01, 2027 — everyone around want money
 
 everyone want money well i want it too! mafia de...
